@@ -1,0 +1,7 @@
+process_step,status,control,business_value
+Source ingestion,Completed,All CSV sources loaded,Single refresh pipeline
+Standardization,Completed,"Name, phone, city, segment normalized",Consistent reporting dimensions
+Data quality gates,Completed,"Completeness, validity, uniqueness, KYC checks",Prevents inaccurate dashboards
+MDM survivorship,Completed,Best record selected by quality score,Trusted golden customer view
+Exception prioritization,Completed,Risk scoring for steward review,Focuses action on high-impact records
+BI publishing,Ready,Power BI-ready output tables,Executive and operations reporting

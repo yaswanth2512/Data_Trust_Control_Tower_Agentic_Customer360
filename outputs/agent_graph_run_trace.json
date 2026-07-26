@@ -1,0 +1,17 @@
+{
+  "run_id": "RUN-20260726-2318",
+  "completed_nodes": [
+    "data_contract",
+    "drift",
+    "anomaly",
+    "impact",
+    "action",
+    "release_gate",
+    "human_review"
+  ],
+  "release_decision": "HOLD_FOR_REVIEW",
+  "quality_score": 83.92,
+  "critical_actions": 14,
+  "human_review_required": true,
+  "next_step": "await_human_approval"
+}

@@ -1,0 +1,12 @@
+engine,feature,num_examples,missing_count,presence_percent,unique_values,status
+lightweight_contract_fallback,source_system,545,0,100.0,3,Pass
+lightweight_contract_fallback,source_customer_id,545,0,100.0,545,Pass
+lightweight_contract_fallback,full_name,545,0,100.0,141,Pass
+lightweight_contract_fallback,email,545,19,96.51,484,Pass
+lightweight_contract_fallback,phone,545,20,96.33,483,Pass
+lightweight_contract_fallback,city,545,0,100.0,13,Pass
+lightweight_contract_fallback,state,545,0,100.0,6,Pass
+lightweight_contract_fallback,segment,545,0,100.0,4,Pass
+lightweight_contract_fallback,signup_date,545,0,100.0,389,Pass
+lightweight_contract_fallback,kyc_status,545,0,100.0,3,Pass
+lightweight_contract_fallback,annual_value,545,0,100.0,499,Pass

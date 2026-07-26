@@ -1,0 +1,101 @@
+decision_id,golden_customer_id,customer_name,priority,recommended_action,reasoning,human_approval,owner,status,next_review
+DEC-0001,GC00119,Ananya Menon,Critical,repair low-quality golden profile + confirm MDM survivorship,"Impact proxy INR 168,996; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0002,GC00166,Aarav Singh,Critical,repair low-quality golden profile + confirm MDM survivorship,"Impact proxy INR 143,009; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0003,GC00274,Pooja Singh,Critical,repair low-quality golden profile,"Impact proxy INR 133,866; quality gap 80 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0004,GC00390,Pooja Gupta,Critical,repair low-quality golden profile + triage open support tickets + confirm MDM survivorship,"Impact proxy INR 126,800; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0005,GC00433,Ananya Menon,Critical,repair low-quality golden profile,"Impact proxy INR 116,970; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0006,GC00082,Meera Patel,Critical,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 86,576; quality gap 25 points; open tickets 2",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0007,GC00426,Ananya Menon,Critical,repair low-quality golden profile,"Impact proxy INR 83,056; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0008,GC00403,Vikram Gupta,Critical,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 82,940; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0009,GC00185,Nisha Menon,Critical,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 82,345; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0010,GC00001,Rohit Patel,Critical,repair low-quality golden profile,"Impact proxy INR 78,407; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0011,GC00366,Priya Das,Critical,validate profile before BI publish,"Impact proxy INR 78,102; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0012,GC00253,Nisha Gupta,Critical,repair low-quality golden profile,"Impact proxy INR 76,170; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0013,GC00225,Arjun Iyer,Critical,repair low-quality golden profile,"Impact proxy INR 76,081; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0014,GC00009,Priya Patel,Critical,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 75,030; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0015,GC00043,Rahul Gupta,High,repair low-quality golden profile,"Impact proxy INR 71,793; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0016,GC00378,Nisha Kumar,High,triage open support tickets,"Impact proxy INR 70,303; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0017,GC00457,Vikram Nair,High,confirm MDM survivorship,"Impact proxy INR 68,988; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0018,GC00470,Rohit Reddy,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 64,629; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0019,GC00317,Aarav Das,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 64,254; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0020,GC00142,Sneha Singh,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 63,717; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0021,GC00052,Rahul Kumar,High,validate profile before BI publish,"Impact proxy INR 62,364; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0022,GC00313,Nisha Kumar,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 62,176; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0023,GC00032,Pooja Das,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 58,336; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0024,GC00049,Rohit Iyer,High,repair low-quality golden profile,"Impact proxy INR 58,043; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0025,GC00115,Sneha Menon,High,validate profile before BI publish,"Impact proxy INR 55,024; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0026,GC00397,Vikram Sharma,High,validate profile before BI publish,"Impact proxy INR 54,922; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0027,GC00392,Vikram Das,High,triage open support tickets,"Impact proxy INR 54,895; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0028,GC00488,Pooja Iyer,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 53,410; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0029,GC00314,Sneha Gupta,High,confirm MDM survivorship,"Impact proxy INR 53,058; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0030,GC00029,Arjun Gupta,High,repair low-quality golden profile,"Impact proxy INR 52,853; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0031,GC00451,Aarav Kumar,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 52,583; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0032,GC00222,Rahul Sharma,High,validate profile before BI publish,"Impact proxy INR 51,433; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0033,GC00445,Vikram Patel,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 50,652; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0034,GC00384,Priya Gupta,High,repair low-quality golden profile + confirm MDM survivorship,"Impact proxy INR 49,480; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0035,GC00182,Pooja Nair,High,repair low-quality golden profile,"Impact proxy INR 49,450; quality gap 30 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0036,GC00371,Meera Sharma,High,triage open support tickets,"Impact proxy INR 49,234; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0037,GC00283,Priya Kumar,High,repair low-quality golden profile,"Impact proxy INR 48,423; quality gap 30 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0038,GC00199,Pooja Menon,High,validate profile before BI publish,"Impact proxy INR 48,366; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0039,GC00066,Arjun Gupta,High,validate profile before BI publish,"Impact proxy INR 46,506; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0040,GC00419,Ananya Singh,High,repair low-quality golden profile,"Impact proxy INR 44,359; quality gap 30 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0041,GC00018,Meera Iyer,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 43,817; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0042,GC00054,Vikram Kumar,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 42,818; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0043,GC00486,Arjun Kumar,High,repair low-quality golden profile,"Impact proxy INR 42,449; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0044,GC00434,Nisha Reddy,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 42,192; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0045,GC00272,Vikram Patel,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 42,074; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0046,GC00256,Aarav Menon,High,confirm MDM survivorship,"Impact proxy INR 41,462; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0047,GC00243,Pooja Das,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 40,534; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0048,GC00021,Aarav Menon,High,triage open support tickets,"Impact proxy INR 39,921; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0049,GC00249,Meera Reddy,High,validate profile before BI publish,"Impact proxy INR 39,546; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0050,GC00437,Arjun Kumar,High,confirm MDM survivorship,"Impact proxy INR 39,484; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0051,GC00387,Pooja Das,High,confirm MDM survivorship,"Impact proxy INR 39,477; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0052,GC00466,Pooja Kumar,High,validate profile before BI publish,"Impact proxy INR 37,250; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0053,GC00086,Pooja Iyer,High,validate profile before BI publish,"Impact proxy INR 37,166; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0054,GC00472,Sneha Das,High,validate profile before BI publish,"Impact proxy INR 36,771; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0055,GC00154,Rahul Das,High,validate profile before BI publish,"Impact proxy INR 36,301; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0056,GC00454,Arjun Reddy,High,validate profile before BI publish,"Impact proxy INR 36,182; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0057,GC00495,Rohit Sharma,High,validate profile before BI publish,"Impact proxy INR 36,158; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0058,GC00245,Meera Sharma,High,repair low-quality golden profile,"Impact proxy INR 36,156; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0059,GC00208,Rohit Reddy,High,validate profile before BI publish,"Impact proxy INR 36,150; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0060,GC00035,Nisha Sharma,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 35,419; quality gap 25 points; open tickets 2",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0061,GC00389,Meera Gupta,High,repair low-quality golden profile,"Impact proxy INR 35,232; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0062,GC00227,Rohit Das,High,confirm MDM survivorship,"Impact proxy INR 34,913; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0063,GC00235,Arjun Gupta,High,validate profile before BI publish,"Impact proxy INR 34,798; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0064,GC00003,Vikram Kumar,High,repair low-quality golden profile,"Impact proxy INR 34,711; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0065,GC00279,Meera Menon,High,repair low-quality golden profile,"Impact proxy INR 34,586; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0066,GC00329,Priya Reddy,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 34,418; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0067,GC00393,Rahul Sharma,High,validate profile before BI publish,"Impact proxy INR 34,161; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0068,GC00181,Nisha Nair,High,validate profile before BI publish,"Impact proxy INR 33,968; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0069,GC00012,Pooja Nair,High,validate profile before BI publish,"Impact proxy INR 33,754; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0070,GC00192,Rahul Reddy,High,validate profile before BI publish,"Impact proxy INR 33,697; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0071,GC00161,Priya Reddy,High,validate profile before BI publish,"Impact proxy INR 33,676; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0072,GC00475,Vikram Kumar,High,validate profile before BI publish,"Impact proxy INR 33,452; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0073,GC00212,Kiran Reddy,High,validate profile before BI publish,"Impact proxy INR 33,356; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0074,GC00132,Rohit Menon,High,validate profile before BI publish,"Impact proxy INR 32,576; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0075,GC00038,Nisha Gupta,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 32,403; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0076,GC00459,Priya Nair,High,validate profile before BI publish,"Impact proxy INR 31,676; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0077,GC00203,Arjun Nair,High,validate profile before BI publish,"Impact proxy INR 31,171; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0078,GC00333,Rahul Sharma,High,validate profile before BI publish,"Impact proxy INR 31,050; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0079,GC00449,Nisha Reddy,High,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 30,766; quality gap 55 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh
+DEC-0080,GC00414,Kiran Iyer,High,confirm MDM survivorship,"Impact proxy INR 30,544; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0081,GC00450,Priya Reddy,High,validate profile before BI publish,"Impact proxy INR 30,528; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0082,GC00396,Pooja Gupta,High,triage open support tickets + confirm MDM survivorship,"Impact proxy INR 30,350; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0083,GC00350,Rahul Gupta,High,validate profile before BI publish,"Impact proxy INR 30,175; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0084,GC00289,Kiran Reddy,Medium,validate profile before BI publish,"Impact proxy INR 29,835; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0085,GC00365,Aarav Singh,Medium,validate profile before BI publish,"Impact proxy INR 29,686; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0086,GC00158,Pooja Das,Medium,triage open support tickets,"Impact proxy INR 29,549; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0087,GC00290,Priya Patel,Medium,repair low-quality golden profile,"Impact proxy INR 29,278; quality gap 50 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0088,GC00427,Arjun Nair,Medium,validate profile before BI publish,"Impact proxy INR 28,468; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0089,GC00124,Arjun Iyer,Medium,validate profile before BI publish,"Impact proxy INR 28,396; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0090,GC00211,Pooja Nair,Medium,repair low-quality golden profile,"Impact proxy INR 28,349; quality gap 55 points; open tickets 0",Required,Data Steward,Queued,Before next BI refresh
+DEC-0091,GC00367,Rohit Gupta,Medium,triage open support tickets,"Impact proxy INR 28,332; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0092,GC00410,Pooja Menon,Medium,triage open support tickets,"Impact proxy INR 28,112; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0093,GC00477,Kiran Patel,Medium,validate profile before BI publish,"Impact proxy INR 27,564; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0094,GC00103,Kiran Kumar,Medium,validate profile before BI publish,"Impact proxy INR 27,524; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0095,GC00041,Kiran Iyer,Medium,triage open support tickets,"Impact proxy INR 27,015; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0096,GC00277,Vikram Patel,Medium,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 26,931; quality gap 55 points; open tickets 2",Required,Data Steward,Queued,Before next BI refresh
+DEC-0097,GC00063,Vikram Kumar,Medium,validate profile before BI publish,"Impact proxy INR 26,866; quality gap 25 points; open tickets 0",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0098,GC00423,Arjun Patel,Medium,triage open support tickets,"Impact proxy INR 26,743; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0099,GC00468,Nisha Gupta,Medium,triage open support tickets,"Impact proxy INR 26,480; quality gap 25 points; open tickets 1",Required,Operations Analyst,Queued,Before next BI refresh
+DEC-0100,GC00238,Rohit Nair,Medium,repair low-quality golden profile + triage open support tickets,"Impact proxy INR 26,204; quality gap 50 points; open tickets 1",Required,Data Steward,Queued,Before next BI refresh

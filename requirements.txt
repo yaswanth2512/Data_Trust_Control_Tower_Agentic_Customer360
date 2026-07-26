@@ -1,0 +1,10 @@
+﻿# Core + agentic analytics stack
+langgraph>=1.0.0
+mcp>=1.0.0
+splink>=4.0.16
+datafusion>=54.0.0
+duckdb>=1.5.0
+pandas>=2.2.0
+# Optional Google open-source validation layer; heavyweight TensorFlow/Beam stack.
+# tensorflow-data-validation>=1.16.0
+# Evidence is a Node/Markdown application; use the generated evidence/ scaffold.

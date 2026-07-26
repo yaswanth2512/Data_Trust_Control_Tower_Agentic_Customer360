@@ -1,0 +1,2 @@
+run_id,release_decision,quality_score,critical_actions,human_review_required,next_step,completed_nodes
+RUN-20260726-2318,HOLD_FOR_REVIEW,83.92,14,True,await_human_approval,data_contract > drift > anomaly > impact > action > release_gate > human_review

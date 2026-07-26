@@ -1,0 +1,134 @@
+golden_customer_id,customer_name,segment,city,revenue,quality_score,city_revenue_zscore,anomaly_score,signals,explainability
+GC00390,Pooja Gupta,Enterprise,Kolkata,223273,45,2.59,100,High revenue exposure; City revenue outlier; Low data quality; SLA breach risk,Rule-based evidence: High revenue exposure; City revenue outlier; Low data quality; SLA breach risk
+GC00082,Meera Patel,Government,Delhi,320306,75,3.85,95,High revenue exposure; City revenue outlier; SLA breach risk,Rule-based evidence: High revenue exposure; City revenue outlier; SLA breach risk
+GC00119,Ananya Menon,Smb,Bengaluru,304538,45,3.1,95,High revenue exposure; City revenue outlier; Low data quality,Rule-based evidence: High revenue exposure; City revenue outlier; Low data quality
+GC00166,Aarav Singh,Smb,Hyderabad,283018,50,3.35,95,High revenue exposure; City revenue outlier; Low data quality,Rule-based evidence: High revenue exposure; City revenue outlier; Low data quality
+GC00378,Nisha Kumar,Enterprise,Hyderabad,271212,75,3.16,95,High revenue exposure; City revenue outlier; SLA breach risk,Rule-based evidence: High revenue exposure; City revenue outlier; SLA breach risk
+GC00433,Ananya Menon,Smb,Delhi,233939,50,2.52,95,High revenue exposure; City revenue outlier; Low data quality,Rule-based evidence: High revenue exposure; City revenue outlier; Low data quality
+GC00451,Aarav Kumar,Smb,Kolkata,194332,75,2.1,95,High revenue exposure; City revenue outlier; SLA breach risk,Rule-based evidence: High revenue exposure; City revenue outlier; SLA breach risk
+GC00470,Rohit Reddy,Enterprise,Chennai,242516,75,2.37,95,High revenue exposure; City revenue outlier; SLA breach risk,Rule-based evidence: High revenue exposure; City revenue outlier; SLA breach risk
+GC00009,Priya Patel,Government,Chennai,131873,45,0.69,70,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00052,Rahul Kumar,Retail,Bengaluru,249454,75,2.31,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00115,Sneha Menon,Government,Delhi,220097,75,2.31,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00163,Vikram Menon,Smb,Delhi,265105,100,3.0,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00185,Nisha Menon,Retail,Bengaluru,145172,45,0.83,70,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00310,Meera Patel,Government,Pune,207348,100,2.38,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00313,Nisha Kumar,Retail,Bengaluru,119353,50,0.47,70,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00314,Sneha Gupta,Government,Pune,206234,75,2.36,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00317,Aarav Das,Retail,Mumbai,241015,75,3.69,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00366,Priya Das,Smb,Bengaluru,312406,75,3.21,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00397,Vikram Sharma,Retail,Hyderabad,219690,75,2.36,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00457,Vikram Nair,Enterprise,Kolkata,269953,75,3.38,70,High revenue exposure; City revenue outlier,Rule-based evidence: High revenue exposure; City revenue outlier
+GC00143,Priya Gupta,Smb,Chennai,21167,50,-0.99,50,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00184,Rohit Iyer,Enterprise,Kolkata,20139,50,-0.83,50,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00243,Pooja Das,Government,Hyderabad,76068,50,0.11,50,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00252,Nisha Iyer,Retail,Chennai,33034,50,-0.81,50,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00449,Nisha Reddy,Smb,Delhi,51393,45,-0.29,50,Low data quality; SLA breach risk,Rule-based evidence: Low data quality; SLA breach risk
+GC00001,Rohit Patel,Government,Bengaluru,156814,50,1.0,45,Low data quality,Rule-based evidence: Low data quality
+GC00032,Pooja Das,Enterprise,Chennai,217343,75,1.99,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00035,Nisha Sharma,Enterprise,Mumbai,115676,75,1.15,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00043,Rahul Gupta,Enterprise,Kolkata,143586,50,1.25,45,Low data quality,Rule-based evidence: Low data quality
+GC00047,Rohit Reddy,Enterprise,Mumbai,117876,100,1.19,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00049,Rohit Iyer,Retail,Bengaluru,105533,45,0.27,45,Low data quality,Rule-based evidence: Low data quality
+GC00054,Vikram Kumar,Government,Delhi,155273,75,1.31,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00084,Nisha Iyer,Smb,Bengaluru,196601,100,1.56,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00097,Arjun Das,Retail,Kolkata,100389,100,0.52,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00116,Vikram Patel,Retail,Kolkata,100883,100,0.53,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00142,Sneha Singh,Retail,Bengaluru,111304,45,0.35,45,Low data quality,Rule-based evidence: Low data quality
+GC00175,Rohit Nair,Retail,Kolkata,131167,100,1.04,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00195,Sneha Nair,Smb,Bengaluru,190244,100,1.47,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00199,Pooja Menon,Smb,Bengaluru,193463,75,1.52,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00222,Rahul Sharma,Smb,Chennai,205732,75,1.81,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00225,Arjun Iyer,Enterprise,Kolkata,138329,45,1.16,45,Low data quality,Rule-based evidence: Low data quality
+GC00232,Rahul Menon,Enterprise,Chennai,107002,100,0.31,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00253,Nisha Gupta,Enterprise,Pune,152339,50,1.43,45,Low data quality,Rule-based evidence: Low data quality
+GC00274,Pooja Singh,Retail,Chennai,167333,20,1.23,45,Low data quality,Rule-based evidence: Low data quality
+GC00285,Rohit Reddy,Retail,Chennai,215636,100,1.96,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00330,Priya Iyer,Enterprise,Mumbai,146683,100,1.78,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00367,Rohit Gupta,Enterprise,Bengaluru,103326,75,0.24,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00371,Meera Sharma,Government,Chennai,186937,75,1.53,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00392,Vikram Das,Retail,Bengaluru,209581,75,1.75,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00403,Vikram Gupta,Government,Kolkata,160880,50,1.54,45,Low data quality,Rule-based evidence: Low data quality
+GC00413,Arjun Patel,Smb,Chennai,217203,100,1.98,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00426,Ananya Menon,Smb,Pune,166111,50,1.67,45,Low data quality,Rule-based evidence: Low data quality
+GC00436,Pooja Iyer,Government,Delhi,192925,100,1.89,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00465,Sneha Patel,Government,Hyderabad,145631,100,1.2,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00473,Pooja Singh,Government,Chennai,196659,100,1.67,45,High revenue exposure,Rule-based evidence: High revenue exposure
+GC00484,Ananya Sharma,Retail,Delhi,174396,100,1.6,45,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00488,Pooja Iyer,Smb,Mumbai,101820,50,0.87,45,Low data quality,Rule-based evidence: Low data quality
+GC00003,Vikram Kumar,Retail,Kolkata,63111,45,-0.11,25,Low data quality,Rule-based evidence: Low data quality
+GC00018,Meera Iyer,Enterprise,Chennai,75121,45,-0.17,25,Low data quality,Rule-based evidence: Low data quality
+GC00022,Aarav Reddy,Smb,Pune,19419,100,-0.88,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00023,Rahul Das,Government,Delhi,40090,75,-0.46,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00024,Meera Patel,Government,Delhi,44249,75,-0.4,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00025,Nisha Sharma,Government,Kolkata,62913,75,-0.11,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00029,Arjun Gupta,Government,Delhi,96097,45,0.4,25,Low data quality,Rule-based evidence: Low data quality
+GC00033,Aarav Nair,Retail,Hyderabad,81439,100,0.19,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00053,Sneha Nair,Smb,Mumbai,4784,70,-1.1,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00058,Aarav Singh,Enterprise,Hyderabad,10089,100,-0.92,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00070,Priya Sharma,Government,Chennai,70448,100,-0.24,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00078,Ananya Nair,Enterprise,Mumbai,31492,50,-0.56,25,Low data quality,Rule-based evidence: Low data quality
+GC00081,Rohit Kumar,Smb,Delhi,43888,45,-0.41,25,Low data quality,Rule-based evidence: Low data quality
+GC00091,Ananya Kumar,Smb,Delhi,36894,50,-0.51,25,Low data quality,Rule-based evidence: Low data quality
+GC00100,Aarav Das,Enterprise,Mumbai,0,45,-1.2,25,Low data quality,Rule-based evidence: Low data quality
+GC00102,Priya Menon,Smb,Kolkata,0,100,-1.17,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00104,Priya Nair,Smb,Chennai,65668,75,-0.32,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00113,Kiran Patel,Smb,Delhi,65151,75,-0.08,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00114,Nisha Reddy,Enterprise,Pune,24169,45,-0.8,25,Low data quality,Rule-based evidence: Low data quality
+GC00118,Kiran Das,Government,Kolkata,20282,45,-0.83,25,Low data quality,Rule-based evidence: Low data quality
+GC00120,Rohit Gupta,Government,Pune,852,100,-1.2,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00123,Meera Gupta,Retail,Delhi,30758,100,-0.61,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00133,Nisha Gupta,Government,Chennai,42201,75,-0.67,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00139,Kiran Sharma,Smb,Hyderabad,0,45,-1.08,25,Low data quality,Rule-based evidence: Low data quality
+GC00146,Meera Nair,Retail,Chennai,72572,100,-0.21,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00153,Sneha Sharma,Enterprise,Pune,0,45,-1.21,25,Low data quality,Rule-based evidence: Low data quality
+GC00160,Meera Nair,Smb,Pune,30148,75,-0.69,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00168,Ananya Gupta,Government,Mumbai,61264,70,0.04,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00169,Priya Singh,Government,Hyderabad,45856,50,-0.36,25,Low data quality,Rule-based evidence: Low data quality
+GC00171,Ananya Das,Retail,Hyderabad,43316,50,-0.4,25,Low data quality,Rule-based evidence: Low data quality
+GC00180,Nisha Das,Smb,Mumbai,0,75,-1.2,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00202,Aarav Gupta,Government,Delhi,0,75,-1.08,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00209,Rohit Reddy,Retail,Pune,83904,75,0.24,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00211,Pooja Nair,Enterprise,Pune,51543,45,-0.32,25,Low data quality,Rule-based evidence: Low data quality
+GC00213,Aarav Singh,Enterprise,Pune,29207,100,-0.71,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00214,Arjun Menon,Government,Chennai,41797,100,-0.68,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00220,Ananya Gupta,Retail,Delhi,64518,75,-0.09,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00238,Rohit Nair,Government,Bengaluru,47407,50,-0.56,25,Low data quality,Rule-based evidence: Low data quality
+GC00239,Arjun Patel,Enterprise,Chennai,47951,75,-0.59,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00245,Meera Sharma,Smb,Hyderabad,65739,45,-0.05,25,Low data quality,Rule-based evidence: Low data quality
+GC00270,Aarav Menon,Smb,Kolkata,48330,50,-0.36,25,Low data quality,Rule-based evidence: Low data quality
+GC00272,Vikram Patel,Government,Bengaluru,79147,50,-0.11,25,Low data quality,Rule-based evidence: Low data quality
+GC00275,Rohit Patel,Enterprise,Delhi,27355,100,-0.66,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00277,Vikram Patel,Government,Bengaluru,39875,45,-0.66,25,Low data quality,Rule-based evidence: Low data quality
+GC00279,Meera Menon,Smb,Delhi,69173,50,-0.02,25,Low data quality,Rule-based evidence: Low data quality
+GC00284,Meera Gupta,Smb,Hyderabad,26608,75,-0.66,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00290,Priya Patel,Smb,Mumbai,58557,50,-0.01,25,Low data quality,Rule-based evidence: Low data quality
+GC00299,Vikram Reddy,Enterprise,Bengaluru,77116,75,-0.14,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00300,Aarav Menon,Enterprise,Chennai,0,100,-1.31,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00316,Kiran Iyer,Government,Chennai,0,50,-1.31,25,Low data quality,Rule-based evidence: Low data quality
+GC00320,Priya Iyer,Smb,Pune,45706,100,-0.42,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00326,Vikram Nair,Smb,Bengaluru,0,45,-1.23,25,Low data quality,Rule-based evidence: Low data quality
+GC00329,Priya Reddy,Smb,Kolkata,63837,50,-0.09,25,Low data quality,Rule-based evidence: Low data quality
+GC00341,Rahul Das,Retail,Pune,35660,50,-0.6,25,Low data quality,Rule-based evidence: Low data quality
+GC00352,Rohit Singh,Retail,Bengaluru,0,50,-1.23,25,Low data quality,Rule-based evidence: Low data quality
+GC00354,Ananya Sharma,Government,Pune,0,75,-1.21,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00363,Aarav Das,Retail,Kolkata,24319,45,-0.76,25,Low data quality,Rule-based evidence: Low data quality
+GC00373,Rahul Sharma,Smb,Bengaluru,22844,100,-0.91,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00380,Arjun Patel,Retail,Hyderabad,35959,75,-0.52,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00381,Priya Menon,Enterprise,Delhi,61294,75,-0.14,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00382,Nisha Singh,Smb,Kolkata,0,45,-1.17,25,Low data quality,Rule-based evidence: Low data quality
+GC00384,Priya Gupta,Smb,Pune,87236,45,0.3,25,Low data quality,Rule-based evidence: Low data quality
+GC00389,Meera Gupta,Government,Kolkata,70464,50,0.02,25,Low data quality,Rule-based evidence: Low data quality
+GC00391,Aarav Kumar,Retail,Bengaluru,90886,75,0.06,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00398,Rahul Patel,Government,Hyderabad,0,100,-1.08,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00417,Rohit Gupta,Government,Chennai,0,75,-1.31,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00423,Arjun Patel,Enterprise,Delhi,96971,75,0.41,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00424,Arjun Iyer,Smb,Delhi,0,75,-1.08,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00428,Sneha Singh,Government,Mumbai,28799,50,-0.61,25,Low data quality,Rule-based evidence: Low data quality
+GC00429,Vikram Nair,Smb,Kolkata,0,45,-1.17,25,Low data quality,Rule-based evidence: Low data quality
+GC00440,Rahul Menon,Retail,Kolkata,0,100,-1.17,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00445,Vikram Patel,Retail,Mumbai,87549,45,0.58,25,Low data quality,Rule-based evidence: Low data quality
+GC00463,Pooja Iyer,Smb,Bengaluru,12945,50,-1.05,25,Low data quality,Rule-based evidence: Low data quality
+GC00468,Nisha Gupta,Retail,Hyderabad,95922,75,0.42,25,SLA breach risk,Rule-based evidence: SLA breach risk
+GC00486,Arjun Kumar,Retail,Pune,84898,50,0.26,25,Low data quality,Rule-based evidence: Low data quality
+GC00492,Vikram Singh,Smb,Delhi,2747,45,-1.04,25,Low data quality,Rule-based evidence: Low data quality

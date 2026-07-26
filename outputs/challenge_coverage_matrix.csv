@@ -1,0 +1,11 @@
+challenge_id,challenge,control,artifact,success_metric,owner,status
+C01,Data quality,"DQ scorecard, MDM survivorship, anomaly and drift agents",data_quality_scorecard.csv; agent_anomaly_register.csv,Overall quality score; duplicate resolution rate,Data Steward,Implemented
+C02,Data access,MCP read-only tools and governed output tables,mcp_data_trust_server.py,Time to answer a release question,Data Platform,Implemented
+C03,Bad visualizations,"Audience-led dashboard with release gate, trends and ranked queue",Data_Trust_Control_Tower_Dashboard.xlsx,Decision clarity; zero formula errors,BI Analyst,Implemented
+C04,Privacy and security,Field classification and least-privilege access matrix,data_classification_inventory.csv,Sensitive fields classified before sharing,Data Governance,Implemented
+C05,Talent shortage,"Reusable runbook, automated agents, SQL/DAX/Python outputs",docs/case_study.md; powerbi/dax_measures.md,Analyst hours saved per refresh,Analytics Lead,Implemented
+C06,Too many analytics tools,"Single product contract with pipeline, agents, MCP and BI layers",docs/tooling_architecture.md,Number of duplicated workflows retired,Data Product Manager,Implemented
+C07,Cost and ROI,Impact proxy and value-based exception prioritization,agent_business_impact.csv,Impact proxy reviewed per analyst hour,Operations Lead,Implemented
+C08,Changing technology,"Framework adapters: LangGraph, MCP, optional Google TFDV",src/langgraph_agent_orchestrator.py; src/google_tfdv_validation.py,Tool swap without changing business rules,Data Engineering,Implemented
+C09,Resistance to change,Explainable recommendations and human approval boundary,agent_action_queue.csv; agent_graph_run_trace.csv,Action adoption and approval turnaround,Business Data Services,Implemented
+C10,Goal setting,Product OKRs and release-gate KPIs,product_metrics.csv,Release readiness; review SLA; quality trend,Product Owner,Implemented

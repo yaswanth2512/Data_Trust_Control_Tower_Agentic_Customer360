@@ -1,0 +1,87 @@
+{
+  "engine": "lightweight_contract_fallback",
+  "google_tool_compatible": true,
+  "dataset": "raw_customers.csv",
+  "num_examples": 545,
+  "features": {
+    "source_system": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 3
+    },
+    "source_customer_id": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 545
+    },
+    "full_name": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 141
+    },
+    "email": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 19,
+      "presence_percent": 96.51,
+      "unique_values": 484
+    },
+    "phone": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 20,
+      "presence_percent": 96.33,
+      "unique_values": 483
+    },
+    "city": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 13
+    },
+    "state": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 6
+    },
+    "segment": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 4
+    },
+    "signup_date": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 389
+    },
+    "kyc_status": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 3
+    },
+    "annual_value": {
+      "type": "string",
+      "num_examples": 545,
+      "missing_count": 0,
+      "presence_percent": 100.0,
+      "unique_values": 499
+    }
+  },
+  "anomalies": [],
+  "next_step": "Install tensorflow-data-validation to run native TFDV statistics and schema validation."
+}

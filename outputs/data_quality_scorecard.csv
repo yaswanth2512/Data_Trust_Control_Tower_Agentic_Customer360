@@ -1,0 +1,7 @@
+dimension,metric,record_count,total_records,percent,quality_score,owner
+Completeness,Missing email,19,545,3.49,96.51,Data Steward
+Validity,Invalid email,25,545,4.59,95.41,Data Steward
+Validity,Invalid phone,51,545,9.36,90.64,Data Steward
+Uniqueness,Duplicate customer,45,545,8.26,91.74,Business Data Services
+Compliance,Pending or rejected KYC,298,545,54.68,45.32,Data Steward
+MDM Output,Golden customer coverage,500,545,91.74,91.74,Business Data Services

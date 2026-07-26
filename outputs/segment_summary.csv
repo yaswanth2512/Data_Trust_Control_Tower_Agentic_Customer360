@@ -1,0 +1,5 @@
+segment,golden_customers,total_revenue,avg_revenue_per_customer,open_tickets,critical_high_exceptions
+Enterprise,123,8828149,71773.57,38,18
+Government,131,9646445,73636.98,52,19
+Retail,128,9680191,75626.49,40,16
+Smb,118,8398440,71173.22,39,23

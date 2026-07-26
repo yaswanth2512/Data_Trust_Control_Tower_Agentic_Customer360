@@ -1,0 +1,4 @@
+tool,engine,status,business_role,sample_result,evidence_file
+Splink,4.0.16,Executed,Probabilistic entity resolution for MDM,29,splink_match_evidence.csv
+Apache DataFusion,datafusion-python,Executed,Fast local SQL over source files,545,
+Evidence,SQL + Markdown project scaffold,Generated,Git-friendly executive reporting,,

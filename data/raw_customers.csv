@@ -1,0 +1,546 @@
+source_system,source_customer_id,full_name,email,phone,city,state,segment,signup_date,kyc_status,annual_value
+CORE_BANKING,CUST00001,Rohit Patel,rohit.patel1@outlook.com,,Bengaluru,KA,Government,2025-01-29,Pending,122757
+CRM,CUST00002,Nisha Menon,nisha.menon2@outlook.com,9235116155,Kolkata,WB,Government,2025-06-09,Verified,149714
+WEB_PORTAL,CUST00003,Vikram Kumar,vikram.kumar3outlook.com,9341316475,Kolkata,WB,Retail,2024-01-06,Pending,145021
+CORE_BANKING,CUST00004,Pooja Reddy,pooja.reddy4@company.in,9835030564,Hyderabad,TS,SMB,2024-04-18,Rejected,108712
+CRM,CUST00005,Rohit Das,rohit.das5@outlook.com,+91 99696 53287,Hyderabad,TS,Government,2023-09-29,Verified,105864
+CORE_BANKING,CUST00006,Kiran Kumar,kiran.kumar6@gmail.com,9845146270,Pune,MH,SMB,2024-06-25,Verified,233201
+WEB_PORTAL,CUST00007,Rohit Menon,rohit.menon7@outlook.com,9880957015,Kolkata,WB,Retail,2024-10-16,Verified,196865
+CRM,CUST00008,Meera Patel,meera.patel8@outlook.com,9248963834,Kolkata,WB,Government,2024-06-29,Verified,69986
+WEB_PORTAL,CUST00009,Priya Patel,priya.patel9outlook.com,+91 90310 51834,Chennai,TN,Government,2023-01-22,Pending,210683
+CRM,CUST00010,Meera Gupta,meera.gupta10@mail.com,9010651333,Hyderabad,TS,Retail,2023-04-07,Rejected,216818
+WEB_PORTAL,CUST00011,Arjun Patel,arjun.patel11@gmail.com,9326773602,Bengaluru,KA,Government,2024-10-29,Verified,115888
+CORE_BANKING,CUST00012,Pooja Nair,pooja.nair12@outlook.com,9098050097,Delhi,DL,Retail,2025-01-05,Pending,22962
+CRM,CUST00013,Nisha Patel,nisha.patel13@mail.com,9399091699,Delhi,DL,SMB,2025-06-01,Verified,108752
+CRM,CUST00014,Rahul Menon,rahul.menon14@gmail.com,9118384251,Pune,MH,Enterprise,2023-11-20,Verified,180076
+CRM,CUST00015,Arjun Menon,arjun.menon15@company.in,9824493534,Delhi,DL,Government,2023-04-17,Verified,16557
+WEB_PORTAL,CUST00016,Aarav Iyer,aarav.iyer16@company.in,+91 96801 12805,Kolkata,WB,Retail,2023-05-14,Verified,60070
+CORE_BANKING,CUST00017,Rohit Reddy,rohit.reddy17@mail.com,+91 93226 02563,Delhi,DL,Government,2023-04-16,Pending,57316
+CRM,CUST00018,Meera Iyer,,9365414586,chennai,TN,Enterprise,2025-04-20,Pending,157198
+CORE_BANKING,CUST00019,Vikram Sharma,vikram.sharma19@company.in,99816934,Bengaluru,KA,SMB,2024-09-02,Verified,118062
+WEB_PORTAL,CUST00020,Ananya Iyer,ananya.iyer20@gmail.com,9465648236,Mumbai,MH,Enterprise,2023-11-18,Rejected,148638
+CORE_BANKING,CUST00021,Aarav Menon,aarav.menon21@company.in,9387214895,Chennai,TN,SMB,2023-08-04,Pending,11402
+CRM,CUST00022,Aarav Reddy,aarav.reddy22@mail.com,9367632016,Pune,MH,SMB,2024-09-17,Verified,124658
+WEB_PORTAL,CUST00023,Rahul Das,rahul.das23@company.in,9986872774,Delhi,DL,Government,2024-06-27,Pending,76984
+CRM,CUST00024,Meera Patel,meera.patel24@company.in,9122362316,Delhi,DL,Government,2023-10-20,Rejected,242197
+WEB_PORTAL,CUST00025,Nisha Sharma,nisha.sharma25@mail.com,9466889373,Kolkata,WB,Government,2025-02-22,Pending,225333
+CRM,CUST00026,Meera Singh,meera.singh26@mail.com,9162720465,Mumbai,MH,Government,2024-06-30,Verified,223866
+WEB_PORTAL,CUST00027,Ananya Das,ananya.das27@gmail.com,9100330923,Bengaluru,KA,Enterprise,2025-02-06,Verified,48984
+CRM,CUST00028,Nisha Kumar,nisha.kumar28@outlook.com,9049663193,Delhi,DL,Retail,2025-01-05,Verified,96017
+CRM,CUST00029,Arjun Gupta,,9671657262,Delhi,DL,Government,2024-01-15,Rejected,119183
+CRM,CUST00030,Pooja Kumar,pooja.kumar30@gmail.com,9799650752,Chennai,TN,Enterprise,2023-11-27,Verified,140430
+CORE_BANKING,CUST00031,Priya Patel,priya.patel31@mail.com,9777014363,Hyderabad,TS,Government,2025-01-07,Verified,97225
+CORE_BANKING,CUST00032,Pooja Das,pooja.das32@outlook.com,9182337498,Chennai,TN,Enterprise,2023-11-10,Pending,84237
+CRM,CUST00033,Aarav Nair,aarav.nair33@gmail.com,9271094777,Hyderabad,TS,Retail,2023-10-08,Verified,110043
+WEB_PORTAL,CUST00034,Meera Patel,meera.patel34@gmail.com,9413186999,Mumbai,MH,Government,2024-10-06,Verified,154062
+CRM,CUST00035,Nisha Sharma,nisha.sharma35@outlook.com,9123281206,Mumbai,MH,Enterprise,2025-01-27,Rejected,23659
+WEB_PORTAL,CUST00036,Rohit Reddy,rohit.reddy36@outlook.com,9242102499,Chennai,TN,Government,2025-03-17,Verified,136195
+WEB_PORTAL,CUST00037,Arjun Das,arjun.das37@gmail.com,9940139904,Pune,MH,Government,2023-03-24,Verified,52576
+CORE_BANKING,CUST00038,Nisha Gupta,nisha.gupta38@gmail.com,95125674,Delhi,DL,Enterprise,2025-04-13,Verified,35388
+WEB_PORTAL,CUST00039,Kiran Nair,kiran.nair39@mail.com,9597703482,Kolkata,WB,SMB,2023-01-02,Pending,86461
+CRM,CUST00040,Arjun Sharma,arjun.sharma40@outlook.com,9712748467,Mumbai,MH,SMB,2024-02-22,Verified,77416
+CORE_BANKING,CUST00041,Kiran Iyer,kiran.iyer41@gmail.com,9997278755,Kolkata,WB,SMB,2024-06-03,Pending,154893
+CORE_BANKING,CUST00042,Kiran Reddy,kiran.reddy42@gmail.com,9662702895,Kolkata,WB,Government,2025-03-05,Verified,194384
+CRM,CUST00043,Rahul Gupta,rahul.gupta43@gmail.com,,Kolkata,WB,Enterprise,2024-11-01,Pending,200760
+WEB_PORTAL,CUST00044,Ananya Gupta,ananya.gupta44@gmail.com,9005045562,Bengaluru,KA,SMB,2025-02-17,Verified,164774
+CORE_BANKING,CUST00045,Kiran Kumar,kiran.kumar45@outlook.com,9740748217,Delhi,DL,Enterprise,2023-09-04,Rejected,226591
+CORE_BANKING,CUST00046,Vikram Reddy,vikram.reddy46@gmail.com,9944064090,Pune,MH,SMB,2025-05-23,Verified,62410
+WEB_PORTAL,CUST00047,Rohit Reddy,rohit.reddy47@outlook.com,9047095214,Mumbai,MH,Enterprise,2023-09-14,Verified,222703
+CORE_BANKING,CUST00048,Rahul Menon,rahul.menon48@company.in,9123685160,Kolkata,WB,Enterprise,2024-05-08,Rejected,220591
+CRM,CUST00049,Rohit Iyer,,9859317461,Bengaluru,KA,Retail,2024-11-22,Pending,237589
+CORE_BANKING,CUST00050,Arjun Singh,arjun.singh50@mail.com,9617964053,Pune,MH,Enterprise,2024-04-09,Verified,20872
+CORE_BANKING,CUST00051,Kiran Menon,kiran.menon51@gmail.com,9900532931,Hyderabad,TS,SMB,2023-05-06,Verified,207996
+CRM,CUST00052,Rahul Kumar,rahul.kumar52@outlook.com,9102053950,Bengaluru,KA,Retail,2023-10-11,Rejected,122512
+CORE_BANKING,CUST00053,Sneha Nair,sneha.nair53outlook.com,+91 98470 07661,Mumbai,MH,SMB,2023-04-22,Verified,38080
+WEB_PORTAL,CUST00054,Vikram Kumar,vikram.kumar54@company.in,9478961183,Delhi,DL,Government,2024-08-22,Rejected,196263
+WEB_PORTAL,CUST00055,Ananya Iyer,ananya.iyer55@company.in,9711116152,Pune,MH,Retail,2023-11-17,Rejected,97693
+CRM,CUST00056,Rohit Gupta,rohit.gupta56@company.in,9983273158,Kolkata,WB,Retail,2025-01-08,Verified,12589
+CORE_BANKING,CUST00057,Rahul Menon,rahul.menon57@company.in,9296120183,Delhi,DL,Enterprise,2025-02-19,Verified,236562
+WEB_PORTAL,CUST00058,Aarav Singh,aarav.singh58@gmail.com,9679764381,Hyderabad,TS,Enterprise,2025-02-11,Verified,62807
+CRM,CUST00059,Kiran Kumar,kiran.kumar59@company.in,9445107622,Bengaluru,KA,Enterprise,2023-01-08,Verified,109089
+CORE_BANKING,CUST00060,Pooja Sharma,pooja.sharma60@gmail.com,9966416052,Pune,MH,Retail,2023-01-20,Rejected,226376
+CORE_BANKING,CUST00061,Ananya Reddy,ananya.reddy61@gmail.com,9535218188,Pune,MH,SMB,2024-08-26,Pending,31949
+WEB_PORTAL,CUST00062,Rahul Menon,rahul.menon62@outlook.com,9277997995,Hyderabad,TS,Government,2023-06-27,Verified,213753
+WEB_PORTAL,CUST00063,Vikram Kumar,vikram.kumar63@gmail.com,9054119986,Bengaluru,KA,Government,2023-12-27,Pending,89286
+CRM,CUST00064,Nisha Das,nisha.das64@mail.com,9518203778,Mumbai,MH,Government,2023-06-04,Verified,182968
+WEB_PORTAL,CUST00065,Nisha Sharma,nisha.sharma65@company.in,9644925192,Kolkata,WB,SMB,2024-10-08,Verified,86155
+CORE_BANKING,CUST00066,Arjun Gupta,arjun.gupta66@outlook.com,9816850542,Delhi,DL,SMB,2025-03-21,Pending,25228
+WEB_PORTAL,CUST00067,Vikram Patel,vikram.patel67@gmail.com,9929622292,Mumbai,MH,Government,2025-02-28,Verified,202234
+CRM,CUST00068,Pooja Das,pooja.das68@company.in,9359774688,Hyderabad,TS,Enterprise,2024-06-30,Verified,173081
+WEB_PORTAL,CUST00069,Meera Iyer,meera.iyer69@gmail.com,9478261375,Mumbai,MH,Government,2023-04-16,Verified,103281
+WEB_PORTAL,CUST00070,Priya Sharma,priya.sharma70@company.in,9472779010,Chennai,TN,Government,2023-04-12,Verified,208468
+CRM,CUST00071,Vikram Reddy,vikram.reddy71@outlook.com,9711798089,Chennai,TN,SMB,2023-05-05,Rejected,54103
+CRM,CUST00072,Rohit Patel,rohit.patel72@gmail.com,9654051531,Mumbai,MH,Enterprise,2024-01-05,Pending,222680
+WEB_PORTAL,CUST00073,Rohit Das,rohit.das73@outlook.com,9704303054,Delhi,DL,SMB,2024-05-05,Verified,98578
+CORE_BANKING,CUST00074,Aarav Iyer,aarav.iyer74@mail.com,9652775841,Chennai,TN,Enterprise,2023-05-08,Verified,31895
+CORE_BANKING,CUST00075,Ananya Iyer,ananya.iyer75@mail.com,9757059640,Delhi,DL,SMB,2023-10-30,Verified,42428
+CRM,CUST00076,Nisha Das,nisha.das76@outlook.com,9690927557,Bengaluru,KA,Enterprise,2023-05-10,Pending,34739
+CORE_BANKING,CUST00077,Aarav Singh,aarav.singh77@gmail.com,9739473121,Pune,MH,Enterprise,2024-06-14,Verified,191001
+CORE_BANKING,CUST00078,Ananya Nair,ananya.nair78@outlook.com,92583132,Mumbai,MH,Enterprise,2023-10-25,Rejected,215675
+CRM,CUST00079,Arjun Singh,arjun.singh79@company.in,9786691251,Mumbai,MH,SMB,2023-03-30,Pending,118408
+WEB_PORTAL,CUST00080,Arjun Sharma,arjun.sharma80@outlook.com,9358414384,Kolkata,WB,SMB,2023-05-08,Pending,49879
+CORE_BANKING,CUST00081,Rohit Kumar,rohit.kumar81gmail.com,9094396907,Delhi,DL,SMB,2024-09-11,Rejected,82970
+CRM,CUST00082,Meera Patel,meera.patel82@mail.com,9592555625,Delhi,DL,Government,2023-03-03,Pending,41930
+WEB_PORTAL,CUST00083,Ananya Sharma,ananya.sharma83@mail.com,+91 92595 32787,Chennai,TN,Government,2024-01-29,Pending,61398
+CORE_BANKING,CUST00084,Nisha Iyer,nisha.iyer84@mail.com,9748016245,Bengaluru,KA,SMB,2023-02-21,Verified,150024
+CORE_BANKING,CUST00085,Vikram Patel,vikram.patel85@company.in,9912165585,Pune,MH,Retail,2024-05-31,Verified,40923
+WEB_PORTAL,CUST00086,Pooja Iyer,pooja.iyer86@mail.com,9259526949,Kolkata,WB,Enterprise,2024-04-30,Rejected,218843
+CRM,CUST00087,Aarav Iyer,aarav.iyer87@mail.com,9097499309,Chennai,TN,Government,2024-11-20,Pending,220393
+WEB_PORTAL,CUST00088,Rohit Reddy,rohit.reddy88@gmail.com,9626368970,Bengaluru,KA,Government,2024-08-09,Rejected,87248
+WEB_PORTAL,CUST00089,Rahul Das,rahul.das89@company.in,9497334843,Mumbai,MH,Government,2023-12-17,Verified,130777
+CORE_BANKING,CUST00090,Sneha Nair,sneha.nair90@company.in,9665240415,Kolkata,WB,Enterprise,2025-01-08,Verified,40985
+CRM,CUST00091,Ananya Kumar,ananya.kumar91@outlook.com,93301657,Delhi,DL,SMB,2024-08-23,Rejected,176151
+CORE_BANKING,CUST00092,Meera Das,meera.das92@company.in,9193802620,Delhi,DL,Enterprise,2023-07-24,Verified,7429
+CORE_BANKING,CUST00093,Vikram Kumar,vikram.kumar93@company.in,9872874315,Mumbai,MH,Enterprise,2023-04-20,Verified,153840
+WEB_PORTAL,CUST00094,Rohit Reddy,rohit.reddy94@mail.com,9161227530,Hyderabad,TS,Enterprise,2024-09-17,Verified,73564
+CRM,CUST00095,Rohit Iyer,rohit.iyer95@gmail.com,9841459332,Delhi,DL,Government,2023-08-30,Pending,204716
+CRM,CUST00096,Priya Kumar,priya.kumar96@mail.com,9910883982,Kolkata,WB,Government,2025-03-17,Verified,240638
+CORE_BANKING,CUST00097,Arjun Das,arjun.das97@outlook.com,9087406403,Kolkata,WB,Retail,2023-02-26,Verified,249783
+CRM,CUST00098,Meera Sharma,meera.sharma98@outlook.com,9656766182,Chennai,TN,SMB,2024-02-23,Pending,223843
+WEB_PORTAL,CUST00099,Aarav Sharma,aarav.sharma99@mail.com,9375243106,Chennai,TN,Retail,2024-04-19,Verified,160698
+WEB_PORTAL,CUST00100,Aarav Das,aarav.das100gmail.com,9738302843,Mumbai,MH,Enterprise,2024-11-19,Pending,84105
+CORE_BANKING,CUST00101,Rahul Nair,rahul.nair101@company.in,9268705685,Hyderabad,TS,Government,2024-02-28,Pending,227649
+CRM,CUST00102,Priya Menon,priya.menon102@mail.com,9688263435,Kolkata,WB,SMB,2024-12-25,Verified,75375
+CRM,CUST00103,Kiran Kumar,kiran.kumar103@outlook.com,9837354033,Mumbai,MH,SMB,2023-02-10,Pending,108974
+CORE_BANKING,CUST00104,Priya Nair,priya.nair104@mail.com,9445877175,Chennai,TN,SMB,2025-03-05,Pending,9251
+WEB_PORTAL,CUST00105,Vikram Nair,vikram.nair105@mail.com,9369378547,Mumbai,MH,Enterprise,2024-08-16,Pending,41689
+WEB_PORTAL,CUST00106,Pooja Nair,pooja.nair106@gmail.com,+91 91006 23120,Pune,MH,Government,2023-07-08,Rejected,9123
+CRM,CUST00107,Aarav Nair,aarav.nair107@gmail.com,9408621182,Mumbai,MH,Government,2024-02-26,Verified,102793
+WEB_PORTAL,CUST00108,Kiran Das,kiran.das108@outlook.com,+91 91016 66870,Mumbai,MH,Enterprise,2023-09-07,Verified,239564
+WEB_PORTAL,CUST00109,Arjun Sharma,arjun.sharma109@mail.com,9489025039,Hyderabad,TS,Enterprise,2023-08-05,Pending,152838
+CORE_BANKING,CUST00110,Priya Kumar,priya.kumar110@company.in,9185016315,Kolkata,WB,Enterprise,2025-05-19,Verified,171231
+CORE_BANKING,CUST00111,Vikram Das,vikram.das111@mail.com,9619431142,Pune,MH,Enterprise,2023-08-22,Verified,28991
+CORE_BANKING,CUST00112,Aarav Menon,aarav.menon112@gmail.com,9788861015,Pune,MH,Retail,2024-01-04,Verified,113477
+CRM,CUST00113,Kiran Patel,kiran.patel113@outlook.com,+91 94447 21264,Delhi,DL,SMB,2024-07-26,Rejected,160662
+CRM,CUST00114,Nisha Reddy,,9659657569,Pune,MH,Enterprise,2023-04-20,Pending,109396
+WEB_PORTAL,CUST00115,Sneha Menon,sneha.menon115@mail.com,9564651939,delhi,DL,Government,2024-12-12,Pending,119938
+CORE_BANKING,CUST00116,Vikram Patel,vikram.patel116@mail.com,9426617979,Kolkata,WB,Retail,2025-05-18,Verified,188929
+CRM,CUST00117,Arjun Kumar,arjun.kumar117@outlook.com,9909656101,Delhi,DL,SMB,2023-03-29,Rejected,103073
+WEB_PORTAL,CUST00118,Kiran Das,kiran.das118outlook.com,9146112545,Kolkata,WB,Government,2024-11-26,Rejected,88600
+WEB_PORTAL,CUST00119,Ananya Menon,,9512382825,Bengaluru,KA,SMB,2025-04-09,Pending,172897
+WEB_PORTAL,CUST00120,Rohit Gupta,rohit.gupta120@outlook.com,+91 90334 19182,Pune,MH,Government,2023-01-30,Verified,161492
+CRM,CUST00121,Kiran Kumar,kiran.kumar121@company.in,9249912513,Pune,MH,Government,2024-08-24,Pending,155681
+WEB_PORTAL,CUST00122,Kiran Gupta,kiran.gupta122@outlook.com,9225790507,Hyderabad,TS,Government,2024-05-13,Rejected,184489
+CORE_BANKING,CUST00123,Meera Gupta,meera.gupta123@mail.com,9340438427,Delhi,DL,Retail,2025-05-10,Verified,208191
+CRM,CUST00124,Arjun Iyer,arjun.iyer124@mail.com,9134074517,Mumbai,MH,Enterprise,2025-04-22,Rejected,48511
+CRM,CUST00125,Nisha Singh,nisha.singh125@gmail.com,+91 99825 44948,Kolkata,WB,Government,2023-07-31,Verified,77698
+CRM,CUST00126,Rohit Singh,rohit.singh126@outlook.com,9367294667,Delhi,DL,Enterprise,2025-06-05,Verified,124195
+WEB_PORTAL,CUST00127,Meera Iyer,meera.iyer127@gmail.com,9518636374,Mumbai,MH,Government,2023-01-03,Verified,239397
+WEB_PORTAL,CUST00128,Rohit Sharma,,+91 92770 63242,Bengaluru,KA,Retail,2023-04-12,Verified,179196
+WEB_PORTAL,CUST00129,Rohit Singh,rohit.singh129@company.in,+91 96110 37129,Bengaluru,KA,Retail,2024-02-10,Rejected,186936
+CORE_BANKING,CUST00130,Rahul Das,rahul.das130@gmail.com,9554262218,Bengaluru,KA,SMB,2023-08-23,Pending,246144
+CRM,CUST00131,Kiran Kumar,kiran.kumar131@gmail.com,9196565234,Delhi,DL,Enterprise,2024-03-29,Verified,227269
+WEB_PORTAL,CUST00132,Rohit Menon,rohit.menon132@outlook.com,9037613791,Hyderabad,TS,SMB,2024-06-14,Rejected,230657
+WEB_PORTAL,CUST00133,Nisha Gupta,nisha.gupta133@outlook.com,9109104300,Chennai,TN,Government,2024-07-13,Rejected,188975
+WEB_PORTAL,CUST00134,Kiran Patel,kiran.patel134@outlook.com,9832856914,Delhi,DL,Retail,2024-07-03,Rejected,35405
+CORE_BANKING,CUST00135,Meera Kumar,meera.kumar135@outlook.com,9027588425,Mumbai,MH,Retail,2023-02-26,Verified,216578
+CORE_BANKING,CUST00136,Kiran Menon,kiran.menon136@gmail.com,9079252419,mumbai,MH,Retail,2023-03-07,Pending,17053
+CRM,CUST00137,Meera Iyer,meera.iyer137@gmail.com,9635365419,Pune,MH,Retail,2023-06-03,Rejected,23068
+CORE_BANKING,CUST00138,Meera Menon,meera.menon138@company.in,9534949375,Kolkata,WB,SMB,2025-05-15,Pending,6671
+CORE_BANKING,CUST00139,Kiran Sharma,kiran.sharma139gmail.com,9641383670,Hyderabad,TS,SMB,2024-07-08,Rejected,188722
+WEB_PORTAL,CUST00140,Sneha Das,sneha.das140@gmail.com,9619906234,Delhi,DL,Enterprise,2023-03-28,Verified,123687
+CRM,CUST00141,Vikram Reddy,vikram.reddy141@gmail.com,+91 97561 85374,Bengaluru,KA,Enterprise,2023-07-27,Verified,61366
+CRM,CUST00142,Sneha Singh,sneha.singh142company.in,9442067883,Bengaluru,KA,Retail,2024-12-29,Pending,39266
+WEB_PORTAL,CUST00143,Priya Gupta,priya.gupta143@gmail.com,91013721,Chennai,TN,SMB,2024-12-03,Rejected,220399
+CORE_BANKING,CUST00144,Pooja Gupta,pooja.gupta144@mail.com,9244720999,Pune,MH,Retail,2023-01-31,Verified,78341
+WEB_PORTAL,CUST00145,Kiran Singh,kiran.singh145@outlook.com,+91 90657 87598,Pune,MH,Retail,2023-07-24,Verified,20359
+WEB_PORTAL,CUST00146,Meera Nair,meera.nair146@outlook.com,9348039652,Chennai,TN,Retail,2025-02-24,Verified,153806
+CORE_BANKING,CUST00147,Nisha Singh,nisha.singh147company.in,+91 90393 08705,Mumbai,MH,Enterprise,2023-07-12,Verified,10744
+CRM,CUST00148,Rahul Kumar,rahul.kumar148@company.in,9691545226,Delhi,DL,Enterprise,2023-05-26,Pending,179465
+WEB_PORTAL,CUST00149,Nisha Singh,nisha.singh149@company.in,9969029593,Pune,MH,Retail,2023-11-11,Pending,95914
+WEB_PORTAL,CUST00150,Sneha Singh,sneha.singh150@company.in,9315410067,Delhi,DL,Government,2023-04-01,Verified,148136
+WEB_PORTAL,CUST00151,Kiran Patel,kiran.patel151@outlook.com,+91 90405 41152,Kolkata,WB,Retail,2024-05-05,Verified,160721
+CORE_BANKING,CUST00152,Nisha Das,nisha.das152@outlook.com,+91 90153 36884,Delhi,DL,Government,2023-02-01,Pending,19288
+CORE_BANKING,CUST00153,Sneha Sharma,sneha.sharma153mail.com,9241714677,Pune,MH,Enterprise,2023-03-31,Rejected,101836
+CORE_BANKING,CUST00154,Rahul Das,rahul.das154@mail.com,9902115869,Bengaluru,KA,Government,2023-09-27,Pending,129849
+WEB_PORTAL,CUST00155,Vikram Patel,vikram.patel155@gmail.com,9992172233,Pune,MH,SMB,2025-05-24,Verified,88820
+WEB_PORTAL,CUST00156,Pooja Patel,pooja.patel156@mail.com,9870998616,Bengaluru,KA,Retail,2024-02-02,Verified,152504
+CORE_BANKING,CUST00157,Ananya Menon,ananya.menon157@mail.com,+91 99970 24629,Kolkata,WB,Enterprise,2024-07-02,Pending,17921
+CRM,CUST00158,Pooja Das,pooja.das158@company.in,+91 94713 24754,Chennai,TN,Government,2024-01-17,Rejected,204096
+WEB_PORTAL,CUST00159,Arjun Iyer,arjun.iyer159@outlook.com,9628902330,Kolkata,WB,Enterprise,2023-02-27,Verified,220877
+CRM,CUST00160,Meera Nair,meera.nair160@gmail.com,9727985524,Pune,MH,SMB,2024-10-12,Pending,229686
+CORE_BANKING,CUST00161,Priya Reddy,priya.reddy161@mail.com,9072290349,Delhi,DL,Government,2023-07-31,Rejected,228238
+CORE_BANKING,CUST00162,Sneha Das,sneha.das162@company.in,9691085899,Chennai,TN,Enterprise,2023-08-12,Verified,230834
+WEB_PORTAL,CUST00163,Vikram Menon,vikram.menon163@company.in,9309652074,Delhi,DL,SMB,2024-12-29,Verified,195460
+WEB_PORTAL,CUST00164,Pooja Reddy,pooja.reddy164@mail.com,9842824172,Delhi,DL,Enterprise,2024-07-01,Verified,63262
+CORE_BANKING,CUST00165,Sneha Reddy,sneha.reddy165@mail.com,9494717099,Delhi,DL,Government,2025-06-11,Verified,113293
+CORE_BANKING,CUST00166,Aarav Singh,aarav.singh166@mail.com,,Hyderabad,TS,SMB,2023-07-25,Pending,133339
+WEB_PORTAL,CUST00167,Ananya Singh,ananya.singh167@mail.com,9600835058,Mumbai,MH,Enterprise,2024-03-20,Verified,38798
+CORE_BANKING,CUST00168,Ananya Gupta,ananya.gupta168outlook.com,9478985625,Mumbai,MH,Government,2024-08-25,Verified,64878
+CRM,CUST00169,Priya Singh,priya.singh169@outlook.com,,Hyderabad,TS,Government,2025-01-21,Rejected,104681
+WEB_PORTAL,CUST00170,Ananya Nair,ananya.nair170@outlook.com,9046184992,Chennai,TN,Enterprise,2024-04-30,Verified,210720
+CRM,CUST00171,Ananya Das,ananya.das171@company.in,,Hyderabad,TS,Retail,2024-09-15,Rejected,44097
+WEB_PORTAL,CUST00172,Ananya Nair,ananya.nair172@gmail.com,9744701204,Bengaluru,KA,Retail,2025-01-10,Verified,228346
+CORE_BANKING,CUST00173,Rahul Singh,rahul.singh173@company.in,9521667467,Chennai,TN,Retail,2024-01-02,Pending,32187
+WEB_PORTAL,CUST00174,Kiran Kumar,kiran.kumar174@mail.com,95902771,Pune,MH,Enterprise,2025-04-01,Verified,189698
+WEB_PORTAL,CUST00175,Rohit Nair,rohit.nair175@outlook.com,+91 95889 16375,Kolkata,WB,Retail,2025-01-31,Verified,173663
+CORE_BANKING,CUST00176,Rahul Nair,rahul.nair176@outlook.com,9354083866,Kolkata,WB,Retail,2024-04-25,Rejected,122196
+WEB_PORTAL,CUST00177,Sneha Patel,sneha.patel177@gmail.com,9880199488,Pune,MH,Retail,2025-02-02,Pending,226332
+WEB_PORTAL,CUST00178,Meera Iyer,meera.iyer178@mail.com,+91 97113 05548,Mumbai,MH,SMB,2025-02-24,Rejected,33039
+CRM,CUST00179,Vikram Kumar,vikram.kumar179@mail.com,+91 93516 09177,Hyderabad,TS,Retail,2023-07-12,Rejected,224890
+CRM,CUST00180,Nisha Das,nisha.das180@outlook.com,9699586693,Mumbai,MH,SMB,2025-03-10,Pending,113198
+WEB_PORTAL,CUST00181,Nisha Nair,nisha.nair181@company.in,9333945228,Chennai,TN,Government,2025-05-13,Rejected,181748
+CORE_BANKING,CUST00182,Pooja Nair,pooja.nair182gmail.com,9200342442,Chennai,TN,Retail,2025-06-17,Verified,218392
+WEB_PORTAL,CUST00183,Meera Patel,meera.patel183@outlook.com,9384066658,Mumbai,MH,Government,2025-06-07,Pending,243940
+WEB_PORTAL,CUST00184,Rohit Iyer,rohit.iyer184@outlook.com,94721228,Kolkata,WB,Enterprise,2024-08-25,Pending,47186
+CORE_BANKING,CUST00185,Nisha Menon,,9590947985,Bengaluru,KA,Retail,2023-12-05,Pending,114033
+CORE_BANKING,CUST00186,Arjun Nair,arjun.nair186@outlook.com,9554398780,Pune,MH,SMB,2023-04-05,Verified,183926
+CORE_BANKING,CUST00187,Sneha Gupta,sneha.gupta187@company.in,+91 98588 77043,Kolkata,WB,Retail,2023-04-27,Verified,60255
+CORE_BANKING,CUST00188,Rohit Reddy,rohit.reddy188@gmail.com,9612075011,Kolkata,WB,SMB,2024-12-02,Verified,111858
+CORE_BANKING,CUST00189,Kiran Das,,9180919015,Delhi,DL,Retail,2024-02-19,Verified,205612
+WEB_PORTAL,CUST00190,Meera Gupta,meera.gupta190@gmail.com,+91 92684 24508,Pune,MH,Government,2025-04-21,Verified,84872
+WEB_PORTAL,CUST00191,Priya Iyer,priya.iyer191@outlook.com,9431290878,Hyderabad,TS,Government,2024-02-27,Verified,98621
+WEB_PORTAL,CUST00192,Rahul Reddy,rahul.reddy192@gmail.com,9759492995,Bengaluru,KA,SMB,2023-10-19,Rejected,77529
+CORE_BANKING,CUST00193,Sneha Singh,sneha.singh193@mail.com,9478129142,Delhi,DL,Retail,2025-01-20,Verified,227714
+WEB_PORTAL,CUST00194,Arjun Sharma,arjun.sharma194@mail.com,9084887256,Kolkata,WB,Government,2024-08-18,Verified,109014
+CRM,CUST00195,Sneha Nair,sneha.nair195@outlook.com,9229927503,Bengaluru,KA,SMB,2024-11-09,Verified,106736
+WEB_PORTAL,CUST00196,Meera Das,meera.das196@company.in,+91 94498 92665,Bengaluru,KA,SMB,2023-02-10,Rejected,97510
+WEB_PORTAL,CUST00197,Sneha Das,sneha.das197@gmail.com,+91 92318 43222,Kolkata,WB,Enterprise,2024-05-08,Verified,131226
+WEB_PORTAL,CUST00198,Rohit Das,rohit.das198@outlook.com,9302992280,Pune,MH,Government,2023-08-04,Verified,235295
+CORE_BANKING,CUST00199,Pooja Menon,pooja.menon199@mail.com,9692929842,Bengaluru,KA,SMB,2023-08-10,Rejected,106046
+WEB_PORTAL,CUST00200,Rahul Patel,rahul.patel200@mail.com,9279908811,Bengaluru,KA,Government,2023-07-27,Rejected,102092
+CORE_BANKING,CUST00201,Aarav Nair,aarav.nair201@mail.com,9916247314,pune,MH,Retail,2023-08-23,Verified,141252
+WEB_PORTAL,CUST00202,Aarav Gupta,aarav.gupta202@company.in,9694486959,Delhi,DL,Government,2023-07-30,Pending,102049
+CORE_BANKING,CUST00203,Arjun Nair,arjun.nair203@company.in,9213721386,Pune,MH,Retail,2023-09-17,Pending,107001
+CRM,CUST00204,Rohit Sharma,rohit.sharma204@mail.com,9143519066,Kolkata,WB,SMB,2023-04-04,Rejected,120073
+WEB_PORTAL,CUST00205,Aarav Reddy,aarav.reddy205@company.in,9883920530,Kolkata,WB,Government,2024-11-03,Rejected,158637
+WEB_PORTAL,CUST00206,Priya Nair,priya.nair206@gmail.com,9895543937,Bengaluru,KA,Retail,2025-01-24,Verified,136902
+WEB_PORTAL,CUST00207,Vikram Iyer,vikram.iyer207@company.in,9947697357,Bengaluru,KA,Enterprise,2025-04-02,Verified,105315
+CRM,CUST00208,Rohit Reddy,rohit.reddy208@company.in,9804341651,Delhi,DL,Enterprise,2024-12-19,Pending,200600
+CRM,CUST00209,Rohit Reddy,rohit.reddy209@outlook.com,9333395211,Pune,MH,Retail,2025-01-24,Rejected,102306
+CORE_BANKING,CUST00210,Nisha Iyer,nisha.iyer210@mail.com,9846392086,Pune,MH,SMB,2024-08-11,Rejected,36553
+WEB_PORTAL,CUST00211,Pooja Nair,,9369155942,Pune,MH,Enterprise,2023-11-20,Pending,135749
+CORE_BANKING,CUST00212,Kiran Reddy,kiran.reddy212@company.in,+91 92929 31438,Pune,MH,SMB,2024-12-18,Rejected,216201
+CRM,CUST00213,Aarav Singh,aarav.singh213@company.in,9890612034,Pune,MH,Enterprise,2024-05-26,Verified,151892
+CORE_BANKING,CUST00214,Arjun Menon,arjun.menon214@gmail.com,9939982455,Chennai,TN,Government,2023-01-21,Verified,126569
+WEB_PORTAL,CUST00215,Rohit Singh,rohit.singh215@company.in,9611253554,Kolkata,WB,Enterprise,2023-06-21,Rejected,113524
+CRM,CUST00216,Rahul Singh,rahul.singh216@outlook.com,9132611178,Kolkata,WB,Retail,2023-01-24,Verified,167031
+CORE_BANKING,CUST00217,Rahul Patel,rahul.patel217@outlook.com,9228200557,Delhi,DL,SMB,2024-02-04,Pending,159882
+WEB_PORTAL,CUST00218,Nisha Das,nisha.das218@mail.com,+91 94578 31745,Delhi,DL,SMB,2025-02-05,Verified,80173
+CORE_BANKING,CUST00219,Meera Nair,meera.nair219@mail.com,9493085368,Bengaluru,KA,Government,2024-12-05,Pending,73938
+WEB_PORTAL,CUST00220,Ananya Gupta,ananya.gupta220@company.in,9463122417,Delhi,DL,Retail,2023-09-03,Pending,18010
+CORE_BANKING,CUST00221,Arjun Sharma,arjun.sharma221@company.in,9031207356,Hyderabad,TS,Retail,2023-04-15,Verified,26030
+CORE_BANKING,CUST00222,Rahul Sharma,rahul.sharma222@gmail.com,+91 94601 36730,Chennai,TN,SMB,2025-03-05,Rejected,107006
+WEB_PORTAL,CUST00223,Rohit Menon,rohit.menon223@gmail.com,+91 91474 35031,Chennai,TN,Retail,2023-06-12,Rejected,211869
+WEB_PORTAL,CUST00224,Priya Sharma,priya.sharma224@mail.com,9132719500,Bengaluru,KA,Government,2024-08-18,Pending,88031
+WEB_PORTAL,CUST00225,Arjun Iyer,,9652407784,Kolkata,WB,Enterprise,2024-03-25,Rejected,77174
+WEB_PORTAL,CUST00226,Nisha Nair,nisha.nair226@outlook.com,9857086209,Hyderabad,TS,Government,2023-03-12,Pending,142381
+CRM,CUST00227,Rohit Das,rohit.das227@company.in,+91 91181 02203,Kolkata,WB,Government,2024-07-18,Rejected,142840
+CORE_BANKING,CUST00228,Nisha Kumar,nisha.kumar228@outlook.com,9371705865,Chennai,TN,Retail,2023-02-20,Verified,25430
+WEB_PORTAL,CUST00229,Priya Nair,priya.nair229@outlook.com,9839288619,Bengaluru,KA,SMB,2023-04-14,Pending,149170
+CRM,CUST00230,Kiran Nair,kiran.nair230@mail.com,9855665939,Chennai,TN,Enterprise,2024-11-04,Rejected,122309
+CORE_BANKING,CUST00231,Kiran Sharma,kiran.sharma231@gmail.com,9404335048,Delhi,DL,Government,2023-02-05,Verified,45922
+CRM,CUST00232,Rahul Menon,rahul.menon232@outlook.com,9969315727,Chennai,TN,Enterprise,2024-08-19,Verified,196572
+CRM,CUST00233,Nisha Gupta,nisha.gupta233@company.in,96139060,Bengaluru,KA,SMB,2025-03-09,Verified,136701
+WEB_PORTAL,CUST00234,Pooja Reddy,pooja.reddy234@mail.com,9981364622,Hyderabad,TS,Enterprise,2023-02-21,Verified,109471
+CRM,CUST00235,Arjun Gupta,arjun.gupta235@outlook.com,9693898331,Kolkata,WB,Retail,2024-12-15,Rejected,116028
+CORE_BANKING,CUST00236,Sneha Iyer,sneha.iyer236@gmail.com,9597927033,Hyderabad,TS,Retail,2023-11-25,Pending,167792
+WEB_PORTAL,CUST00237,Rahul Menon,rahul.menon237@gmail.com,+91 95383 38848,Bengaluru,KA,Retail,2023-12-18,Rejected,157831
+CRM,CUST00238,Rohit Nair,rohit.nair238@gmail.com,,Bengaluru,KA,Government,2023-09-19,Pending,104798
+WEB_PORTAL,CUST00239,Arjun Patel,arjun.patel239@gmail.com,9780038457,Chennai,TN,Enterprise,2024-05-11,Pending,136400
+CORE_BANKING,CUST00240,Vikram Sharma,vikram.sharma240@gmail.com,9325621689,Delhi,DL,Government,2023-09-21,Verified,243481
+CRM,CUST00241,Nisha Iyer,nisha.iyer241@outlook.com,9324826292,Pune,MH,Enterprise,2024-07-09,Pending,195599
+CORE_BANKING,CUST00242,Aarav Iyer,aarav.iyer242@mail.com,9423122099,Pune,MH,Retail,2024-02-26,Verified,25834
+WEB_PORTAL,CUST00243,Pooja Das,pooja.das243@mail.com,,Hyderabad,TS,Government,2024-05-29,Pending,199606
+CRM,CUST00244,Rohit Reddy,rohit.reddy244@outlook.com,9975736609,Kolkata,WB,Retail,2023-07-29,Verified,123386
+WEB_PORTAL,CUST00245,Meera Sharma,meera.sharma245mail.com,9680347644,Hyderabad,TS,SMB,2024-06-15,Rejected,222551
+WEB_PORTAL,CUST00246,Rohit Das,rohit.das246@gmail.com,9826657027,Bengaluru,KA,Enterprise,2025-01-09,Verified,186329
+CRM,CUST00247,Rohit Singh,rohit.singh247@gmail.com,9518689268,Delhi,DL,SMB,2025-01-20,Pending,232755
+CRM,CUST00248,Rahul Singh,rahul.singh248@mail.com,97421230,Kolkata,WB,Government,2024-12-30,Verified,164379
+WEB_PORTAL,CUST00249,Meera Reddy,meera.reddy249@mail.com,99903849,Hyderabad,TS,Enterprise,2024-08-25,Verified,43109
+CORE_BANKING,CUST00250,Aarav Kumar,aarav.kumar250company.in,9622499982,Kolkata,WB,Enterprise,2024-09-09,Verified,101618
+WEB_PORTAL,CUST00251,Kiran Patel,kiran.patel251@gmail.com,9458683390,Kolkata,WB,Government,2024-03-13,Verified,116949
+WEB_PORTAL,CUST00252,Nisha Iyer,nisha.iyer252@company.in,97877293,chennai,TN,Retail,2024-06-22,Pending,214600
+CORE_BANKING,CUST00253,Nisha Gupta,nisha.gupta253@company.in,,Pune,MH,Enterprise,2023-02-16,Rejected,194896
+CRM,CUST00254,Nisha Kumar,nisha.kumar254@outlook.com,9770272785,Bengaluru,KA,Enterprise,2025-05-02,Verified,150536
+WEB_PORTAL,CUST00255,Arjun Sharma,arjun.sharma255@company.in,9512405682,Hyderabad,TS,Enterprise,2024-08-14,Verified,191080
+CORE_BANKING,CUST00256,Aarav Menon,aarav.menon256@outlook.com,+91 94384 21503,Pune,MH,SMB,2023-03-30,Pending,94159
+CORE_BANKING,CUST00257,Meera Nair,meera.nair257@outlook.com,9823076810,Chennai,TN,Enterprise,2025-03-05,Rejected,238094
+WEB_PORTAL,CUST00258,Aarav Patel,,9435334485,Mumbai,MH,Retail,2025-02-23,Verified,168301
+WEB_PORTAL,CUST00259,Arjun Nair,arjun.nair259@company.in,9493214958,Bengaluru,KA,Retail,2023-07-31,Rejected,19103
+WEB_PORTAL,CUST00260,Ananya Gupta,ananya.gupta260@mail.com,9381792171,Pune,MH,SMB,2023-07-03,Pending,42675
+CRM,CUST00261,Nisha Menon,nisha.menon261@company.in,9770171577,Chennai,TN,Retail,2024-02-06,Rejected,219316
+WEB_PORTAL,CUST00262,Pooja Patel,pooja.patel262@gmail.com,9696393827,Chennai,TN,Government,2024-07-23,Verified,147744
+WEB_PORTAL,CUST00263,Pooja Reddy,pooja.reddy263@gmail.com,+91 97199 75817,Hyderabad,TS,Government,2024-11-09,Verified,134576
+CRM,CUST00264,Rohit Sharma,rohit.sharma264@gmail.com,9784699733,Bengaluru,KA,Enterprise,2023-08-11,Rejected,193164
+WEB_PORTAL,CUST00265,Sneha Patel,sneha.patel265@mail.com,9058008514,Mumbai,MH,Enterprise,2023-01-09,Rejected,111439
+WEB_PORTAL,CUST00266,Kiran Gupta,kiran.gupta266@outlook.com,9656242201,Mumbai,MH,SMB,2023-08-05,Verified,40971
+WEB_PORTAL,CUST00267,Rohit Gupta,rohit.gupta267@mail.com,96876532,Kolkata,WB,SMB,2024-04-11,Verified,112698
+CRM,CUST00268,Arjun Kumar,arjun.kumar268@mail.com,9712847818,Chennai,TN,Retail,2023-02-04,Verified,165704
+CRM,CUST00269,Aarav Iyer,aarav.iyer269@mail.com,9956544209,Mumbai,MH,Government,2025-03-08,Pending,155171
+WEB_PORTAL,CUST00270,Aarav Menon,aarav.menon270@gmail.com,98144294,Kolkata,WB,SMB,2025-01-25,Pending,177793
+CORE_BANKING,CUST00271,Meera Iyer,meera.iyer271@outlook.com,9051292766,Kolkata,WB,Enterprise,2023-06-29,Verified,173364
+CORE_BANKING,CUST00272,Vikram Patel,vikram.patel272@mail.com,98366742,Bengaluru,KA,Government,2023-06-21,Rejected,182862
+CRM,CUST00273,Sneha Nair,sneha.nair273@company.in,9454414967,Delhi,DL,SMB,2023-02-12,Verified,182659
+CRM,CUST00274,Pooja Singh,pooja.singh274gmail.com,91817534,Chennai,TN,Retail,2024-07-14,Pending,162125
+CRM,CUST00275,Rohit Patel,rohit.patel275@outlook.com,9921244717,Delhi,DL,Enterprise,2023-05-03,Verified,47458
+CORE_BANKING,CUST00276,Ananya Menon,ananya.menon276@mail.com,9427173962,Kolkata,WB,Retail,2023-03-05,Rejected,192537
+CRM,CUST00277,Vikram Patel,vikram.patel277company.in,9720064256,Bengaluru,KA,Government,2023-03-16,Rejected,226262
+CRM,CUST00278,Pooja Patel,pooja.patel278@mail.com,+91 97198 55460,Mumbai,MH,Enterprise,2023-08-20,Verified,225510
+CRM,CUST00279,Meera Menon,meera.menon279@gmail.com,94615717,delhi,DL,SMB,2023-07-27,Rejected,106913
+CORE_BANKING,CUST00280,Ananya Nair,ananya.nair280mail.com,9505061387,Delhi,DL,SMB,2023-11-12,Verified,14667
+CRM,CUST00281,Pooja Singh,pooja.singh281@mail.com,9320204179,Pune,MH,Government,2024-10-31,Pending,21543
+WEB_PORTAL,CUST00282,Priya Gupta,priya.gupta282@mail.com,9982530925,Chennai,TN,Enterprise,2025-04-10,Pending,119992
+CRM,CUST00283,Priya Kumar,priya.kumar283mail.com,9710021946,Bengaluru,KA,SMB,2023-05-17,Verified,142124
+WEB_PORTAL,CUST00284,Meera Gupta,meera.gupta284@gmail.com,+91 99145 60833,Hyderabad,TS,SMB,2023-06-28,Rejected,206937
+CRM,CUST00285,Rohit Reddy,rohit.reddy285@gmail.com,9772200543,Chennai,TN,Retail,2023-02-24,Verified,199095
+CRM,CUST00286,Aarav Nair,aarav.nair286@mail.com,+91 93799 56353,Hyderabad,TS,SMB,2023-06-11,Rejected,238666
+CORE_BANKING,CUST00287,Priya Patel,priya.patel287@gmail.com,+91 99726 52735,Pune,MH,Retail,2024-08-22,Verified,40783
+CRM,CUST00288,Ananya Das,ananya.das288@company.in,9292983168,Pune,MH,Enterprise,2024-03-04,Verified,196369
+CORE_BANKING,CUST00289,Kiran Reddy,kiran.reddy289@outlook.com,9290600780,Hyderabad,TS,Retail,2023-12-02,Rejected,134836
+CRM,CUST00290,Priya Patel,priya.patel290@mail.com,,Mumbai,MH,SMB,2025-02-10,Rejected,53482
+CRM,CUST00291,Sneha Das,sneha.das291@gmail.com,9804649893,Delhi,DL,Retail,2024-10-10,Verified,237778
+CORE_BANKING,CUST00292,Aarav Patel,aarav.patel292@gmail.com,9818325381,Pune,MH,SMB,2024-01-10,Pending,89007
+CORE_BANKING,CUST00293,Sneha Menon,sneha.menon293@company.in,9778817884,Mumbai,MH,Retail,2024-11-27,Pending,238807
+CRM,CUST00294,Meera Patel,meera.patel294@company.in,9241272380,Bengaluru,KA,Enterprise,2024-02-05,Rejected,121355
+CRM,CUST00295,Pooja Sharma,pooja.sharma295@gmail.com,9856955798,Chennai,TN,Enterprise,2023-07-13,Pending,211901
+CORE_BANKING,CUST00296,Vikram Reddy,vikram.reddy296@gmail.com,9292842222,Pune,MH,Enterprise,2024-01-16,Verified,53364
+WEB_PORTAL,CUST00297,Priya Nair,priya.nair297@company.in,9782841067,Delhi,DL,Enterprise,2023-02-05,Verified,129232
+WEB_PORTAL,CUST00298,Vikram Kumar,vikram.kumar298@mail.com,+91 97028 14069,Delhi,DL,SMB,2023-05-31,Pending,209808
+WEB_PORTAL,CUST00299,Vikram Reddy,vikram.reddy299@mail.com,+91 98637 59980,Bengaluru,KA,Enterprise,2023-03-27,Rejected,102735
+CORE_BANKING,CUST00300,Aarav Menon,aarav.menon300@mail.com,9767426629,Chennai,TN,Enterprise,2023-12-26,Verified,249620
+CORE_BANKING,CUST00301,Nisha Gupta,nisha.gupta301@company.in,9923264870,Bengaluru,KA,Government,2023-01-07,Pending,12035
+WEB_PORTAL,CUST00302,Aarav Singh,aarav.singh302@mail.com,9462730147,Chennai,TN,Government,2023-11-04,Verified,169625
+CRM,CUST00303,Rohit Das,rohit.das303@company.in,9429025725,Delhi,DL,Enterprise,2025-04-17,Verified,80984
+WEB_PORTAL,CUST00304,Vikram Nair,vikram.nair304@outlook.com,9192855445,delhi,DL,Enterprise,2023-03-20,Verified,209159
+CRM,CUST00305,Meera Gupta,meera.gupta305@outlook.com,+91 93898 88167,chennai,TN,Enterprise,2023-06-16,Verified,186154
+WEB_PORTAL,CUST00306,Sneha Singh,sneha.singh306@company.in,9132234232,Kolkata,WB,Retail,2024-03-28,Rejected,203530
+CRM,CUST00307,Kiran Sharma,kiran.sharma307@gmail.com,9014011939,Hyderabad,TS,Enterprise,2023-04-21,Verified,97327
+WEB_PORTAL,CUST00308,Rahul Nair,rahul.nair308@outlook.com,9908334280,Kolkata,WB,Government,2025-01-16,Verified,188011
+CRM,CUST00309,Nisha Singh,nisha.singh309@outlook.com,9638361517,Pune,MH,Retail,2024-11-20,Verified,91013
+CORE_BANKING,CUST00310,Meera Patel,meera.patel310@company.in,9386463175,Pune,MH,Government,2023-10-18,Verified,36252
+WEB_PORTAL,CUST00311,Rahul Gupta,rahul.gupta311@gmail.com,9215353961,Pune,MH,Enterprise,2024-12-12,Rejected,98348
+WEB_PORTAL,CUST00312,Meera Kumar,meera.kumar312@company.in,+91 91477 32010,Pune,MH,Enterprise,2024-05-11,Pending,84364
+CRM,CUST00313,Nisha Kumar,nisha.kumar313@mail.com,,Bengaluru,KA,Retail,2025-02-17,Rejected,122995
+CRM,CUST00314,Sneha Gupta,sneha.gupta314@gmail.com,9427624671,Pune,MH,Government,2024-04-15,Rejected,152391
+CORE_BANKING,CUST00315,Rahul Nair,rahul.nair315@mail.com,+91 95450 09025,Bengaluru,KA,Enterprise,2024-02-05,Rejected,30519
+CORE_BANKING,CUST00316,Kiran Iyer,kiran.iyer316@gmail.com,,Chennai,TN,Government,2024-02-26,Rejected,74892
+CORE_BANKING,CUST00317,Aarav Das,aarav.das317@mail.com,9171357852,Mumbai,MH,Retail,2023-01-23,Pending,80328
+CORE_BANKING,CUST00318,Vikram Sharma,vikram.sharma318@outlook.com,+91 99195 41987,Chennai,TN,Enterprise,2024-08-10,Rejected,178921
+CORE_BANKING,CUST00319,Arjun Iyer,arjun.iyer319@company.in,9820829737,Hyderabad,TS,Government,2024-02-29,Verified,141909
+CRM,CUST00320,Priya Iyer,priya.iyer320@outlook.com,9665136442,Pune,MH,SMB,2023-06-01,Verified,69379
+CORE_BANKING,CUST00321,Vikram Das,vikram.das321mail.com,+91 92420 44820,Pune,MH,Retail,2024-07-27,Verified,162705
+WEB_PORTAL,CUST00322,Vikram Patel,vikram.patel322@gmail.com,9231981898,Pune,MH,Enterprise,2024-01-08,Verified,223191
+WEB_PORTAL,CUST00323,Nisha Gupta,nisha.gupta323@outlook.com,9123476490,Kolkata,WB,Government,2025-02-05,Rejected,183975
+CORE_BANKING,CUST00324,Priya Menon,priya.menon324@mail.com,9090034864,Kolkata,WB,SMB,2023-05-29,Rejected,106835
+CRM,CUST00325,Aarav Gupta,aarav.gupta325@outlook.com,9275604177,Chennai,TN,Retail,2023-11-05,Pending,188102
+CORE_BANKING,CUST00326,Vikram Nair,vikram.nair326company.in,9027206345,Bengaluru,KA,SMB,2023-12-27,Rejected,212786
+WEB_PORTAL,CUST00327,Sneha Das,sneha.das327@outlook.com,9543165266,Pune,MH,SMB,2025-06-13,Verified,126221
+CRM,CUST00328,Priya Menon,priya.menon328@gmail.com,9421529108,Delhi,DL,Retail,2025-05-22,Pending,192056
+CORE_BANKING,CUST00329,Priya Reddy,priya.reddy329@company.in,,Kolkata,WB,SMB,2025-04-12,Rejected,242850
+WEB_PORTAL,CUST00330,Priya Iyer,priya.iyer330@mail.com,9563669411,Mumbai,MH,Enterprise,2024-12-01,Verified,6405
+CORE_BANKING,CUST00331,Vikram Nair,vikram.nair331@mail.com,9809242875,Mumbai,MH,SMB,2024-01-26,Verified,35629
+CORE_BANKING,CUST00332,Sneha Sharma,sneha.sharma332@company.in,9494856257,Hyderabad,TS,Government,2024-05-26,Verified,54524
+CRM,CUST00333,Rahul Sharma,rahul.sharma333@mail.com,9617075877,Hyderabad,TS,Retail,2023-07-07,Pending,232586
+WEB_PORTAL,CUST00334,Vikram Singh,vikram.singh334@company.in,9390892613,kolkata,WB,Retail,2023-06-22,Rejected,102926
+CRM,CUST00335,Nisha Patel,nisha.patel335@gmail.com,9774905097,Kolkata,WB,SMB,2023-11-28,Pending,231303
+CRM,CUST00336,Aarav Menon,aarav.menon336@gmail.com,9164236103,Chennai,TN,SMB,2025-03-28,Verified,83262
+CORE_BANKING,CUST00337,Meera Gupta,meera.gupta337@outlook.com,9583776749,Delhi,DL,SMB,2025-04-05,Rejected,170330
+CORE_BANKING,CUST00338,Kiran Patel,kiran.patel338@mail.com,+91 92788 14761,Bengaluru,KA,Enterprise,2024-06-09,Pending,142125
+WEB_PORTAL,CUST00339,Kiran Menon,kiran.menon339@gmail.com,+91 98661 79454,Mumbai,MH,Government,2023-02-18,Pending,211091
+CORE_BANKING,CUST00340,Rahul Gupta,rahul.gupta340@company.in,9794523219,bengaluru,KA,Government,2023-03-27,Verified,8487
+CORE_BANKING,CUST00341,Rahul Das,rahul.das341@mail.com,,Pune,MH,Retail,2024-12-09,Pending,131121
+CORE_BANKING,CUST00342,Rohit Singh,rohit.singh342@outlook.com,9276012277,Delhi,DL,Government,2023-09-05,Verified,92516
+WEB_PORTAL,CUST00343,Aarav Patel,aarav.patel343@mail.com,9998407678,Delhi,DL,Government,2025-05-17,Pending,192246
+WEB_PORTAL,CUST00344,Aarav Nair,aarav.nair344@company.in,9671795760,Bengaluru,KA,SMB,2024-03-08,Verified,246627
+WEB_PORTAL,CUST00345,Nisha Das,nisha.das345@mail.com,9572934172,Hyderabad,TS,Government,2023-10-28,Verified,66530
+CORE_BANKING,CUST00346,Priya Nair,priya.nair346@company.in,9801561931,Bengaluru,KA,Retail,2023-01-19,Verified,239964
+CRM,CUST00347,Rahul Nair,rahul.nair347@gmail.com,9711991808,Mumbai,MH,SMB,2024-11-16,Verified,190640
+CRM,CUST00348,Meera Nair,meera.nair348@outlook.com,9213760375,Pune,MH,Government,2025-01-20,Verified,170004
+WEB_PORTAL,CUST00349,Rohit Reddy,rohit.reddy349@mail.com,9666785072,Hyderabad,TS,Enterprise,2025-02-10,Verified,110290
+CRM,CUST00350,Rahul Gupta,rahul.gupta350@outlook.com,9846684550,Bengaluru,KA,Government,2024-02-07,Rejected,173789
+WEB_PORTAL,CUST00351,Priya Nair,priya.nair351@mail.com,9634108562,Mumbai,MH,Enterprise,2025-03-18,Verified,203455
+WEB_PORTAL,CUST00352,Rohit Singh,rohit.singh352@company.in,96810548,Bengaluru,KA,Retail,2023-01-29,Rejected,83108
+CRM,CUST00353,Nisha Sharma,nisha.sharma353@outlook.com,9926831589,Pune,MH,Government,2023-12-14,Rejected,26481
+CORE_BANKING,CUST00354,Ananya Sharma,ananya.sharma354@outlook.com,9869886497,Pune,MH,Government,2023-05-14,Pending,42839
+CORE_BANKING,CUST00355,Arjun Singh,arjun.singh355@outlook.com,9813770285,Pune,MH,Enterprise,2024-12-29,Verified,15559
+CORE_BANKING,CUST00356,Arjun Singh,arjun.singh356@company.in,+91 92296 04432,Bengaluru,KA,Retail,2024-01-16,Rejected,131137
+CORE_BANKING,CUST00357,Nisha Menon,nisha.menon357@mail.com,9922877725,Mumbai,MH,Government,2024-04-08,Verified,146818
+WEB_PORTAL,CUST00358,Aarav Das,aarav.das358@gmail.com,9948181398,Delhi,DL,Government,2023-10-12,Verified,36531
+CORE_BANKING,CUST00359,Rohit Nair,rohit.nair359@outlook.com,9971895690,Hyderabad,TS,Retail,2023-01-20,Verified,105141
+WEB_PORTAL,CUST00360,Vikram Patel,vikram.patel360@outlook.com,91246209,Bengaluru,KA,Government,2023-04-12,Verified,88896
+CORE_BANKING,CUST00361,Rahul Gupta,rahul.gupta361@gmail.com,9993788614,Chennai,TN,Government,2023-09-22,Pending,244530
+WEB_PORTAL,CUST00362,Aarav Menon,aarav.menon362@gmail.com,9249671832,Mumbai,MH,Government,2024-08-23,Rejected,15955
+CORE_BANKING,CUST00363,Aarav Das,,9749465398,Kolkata,WB,Retail,2024-09-27,Rejected,188089
+CORE_BANKING,CUST00364,Ananya Singh,ananya.singh364@mail.com,+91 95547 43553,Delhi,DL,Retail,2024-07-23,Rejected,6121
+WEB_PORTAL,CUST00365,Aarav Singh,aarav.singh365@mail.com,9180715695,Pune,MH,Retail,2024-07-23,Rejected,102119
+WEB_PORTAL,CUST00366,Priya Das,priya.das366@gmail.com,95319433,Bengaluru,KA,SMB,2023-08-15,Verified,56402
+CORE_BANKING,CUST00367,Rohit Gupta,rohit.gupta367@mail.com,9999219212,Bengaluru,KA,Enterprise,2025-06-09,Pending,227210
+WEB_PORTAL,CUST00368,Rohit Sharma,rohit.sharma368@company.in,9060566418,Delhi,DL,SMB,2024-11-25,Verified,77858
+CRM,CUST00369,Kiran Nair,kiran.nair369@mail.com,+91 99036 13325,Pune,MH,Retail,2023-11-20,Verified,225334
+CRM,CUST00370,Vikram Reddy,vikram.reddy370@company.in,9831997179,Bengaluru,KA,Retail,2024-04-29,Pending,21253
+WEB_PORTAL,CUST00371,Meera Sharma,meera.sharma371@mail.com,9804661963,Chennai,TN,Government,2024-09-17,Rejected,235670
+WEB_PORTAL,CUST00372,Nisha Kumar,nisha.kumar372@gmail.com,9311091939,Bengaluru,KA,Government,2023-12-14,Pending,68740
+CORE_BANKING,CUST00373,Rahul Sharma,rahul.sharma373@mail.com,+91 95498 22749,Bengaluru,KA,SMB,2023-05-11,Verified,67229
+CORE_BANKING,CUST00374,Arjun Nair,arjun.nair374@company.in,9315377959,Kolkata,WB,Retail,2023-02-25,Rejected,234665
+WEB_PORTAL,CUST00375,Aarav Das,aarav.das375@outlook.com,+91 93375 63620,Hyderabad,TS,Enterprise,2023-01-04,Rejected,55961
+CRM,CUST00376,Rohit Kumar,rohit.kumar376@gmail.com,+91 93425 83230,Kolkata,WB,SMB,2024-01-04,Rejected,176670
+CORE_BANKING,CUST00377,Ananya Iyer,ananya.iyer377@outlook.com,9289611223,Hyderabad,TS,SMB,2023-11-09,Verified,205037
+WEB_PORTAL,CUST00378,Nisha Kumar,nisha.kumar378@company.in,9042897317,Hyderabad,TS,Enterprise,2025-05-24,Rejected,141024
+CORE_BANKING,CUST00379,Meera Singh,meera.singh379@mail.com,9496903337,Chennai,TN,SMB,2024-12-30,Verified,71723
+CRM,CUST00380,Arjun Patel,arjun.patel380@company.in,9907895677,Hyderabad,TS,Retail,2025-02-08,Pending,120785
+CORE_BANKING,CUST00381,Priya Menon,priya.menon381@gmail.com,9814311150,Delhi,DL,Enterprise,2023-03-19,Pending,189979
+WEB_PORTAL,CUST00382,Nisha Singh,,9445669078,Kolkata,WB,SMB,2025-02-09,Rejected,66269
+CORE_BANKING,CUST00383,Arjun Kumar,arjun.kumar383@mail.com,9366377805,Kolkata,WB,Government,2024-07-19,Verified,94082
+CORE_BANKING,CUST00384,Priya Gupta,priya.gupta384company.in,9022599996,Pune,MH,SMB,2024-12-03,Rejected,33478
+CORE_BANKING,CUST00385,Sneha Kumar,sneha.kumar385@gmail.com,9209702316,Pune,MH,Retail,2024-10-16,Verified,140929
+CORE_BANKING,CUST00386,Aarav Singh,aarav.singh386@mail.com,9867163234,Chennai,TN,Enterprise,2025-05-30,Pending,136720
+CRM,CUST00387,Pooja Das,pooja.das387@outlook.com,99385977,Chennai,TN,Government,2023-07-26,Verified,188583
+CRM,CUST00388,Pooja Menon,pooja.menon388@mail.com,9676291603,Pune,MH,Retail,2024-09-19,Pending,243219
+CRM,CUST00389,Meera Gupta,meera.gupta389@company.in,95672438,Kolkata,WB,Government,2024-07-20,Rejected,95087
+CORE_BANKING,CUST00390,Pooja Gupta,,9125777118,Kolkata,WB,Enterprise,2023-07-19,Pending,49718
+CORE_BANKING,CUST00391,Aarav Kumar,aarav.kumar391@gmail.com,9104275230,Bengaluru,KA,Retail,2023-07-01,Rejected,185970
+CRM,CUST00392,Vikram Das,vikram.das392@gmail.com,9353310600,Bengaluru,KA,Retail,2024-09-04,Pending,194795
+CRM,CUST00393,Rahul Sharma,rahul.sharma393@company.in,9938661331,Pune,MH,Government,2024-06-08,Pending,125265
+CORE_BANKING,CUST00394,Priya Patel,priya.patel394@company.in,9649718924,Delhi,DL,SMB,2025-04-14,Verified,50961
+CORE_BANKING,CUST00395,Rohit Iyer,rohit.iyer395@gmail.com,99768389,Kolkata,WB,Retail,2024-11-13,Verified,66969
+WEB_PORTAL,CUST00396,Pooja Gupta,pooja.gupta396@gmail.com,9432630397,Kolkata,WB,Retail,2023-09-07,Rejected,174881
+WEB_PORTAL,CUST00397,Vikram Sharma,vikram.sharma397@company.in,9033968527,Hyderabad,TS,Retail,2025-05-17,Pending,58535
+WEB_PORTAL,CUST00398,Rahul Patel,rahul.patel398@outlook.com,9742336293,Hyderabad,TS,Government,2024-08-29,Verified,99262
+CORE_BANKING,CUST00399,Kiran Gupta,kiran.gupta399@mail.com,9270661498,Hyderabad,TS,Government,2024-04-27,Verified,103342
+CORE_BANKING,CUST00400,Arjun Kumar,arjun.kumar400@outlook.com,9300857666,Pune,MH,Retail,2023-03-15,Rejected,236997
+CRM,CUST00401,Aarav Patel,aarav.patel401@outlook.com,9587506633,Pune,MH,Retail,2024-08-02,Pending,73506
+CORE_BANKING,CUST00402,Nisha Das,nisha.das402@outlook.com,9201166918,Delhi,DL,Enterprise,2023-05-31,Rejected,158637
+WEB_PORTAL,CUST00403,Vikram Gupta,vikram.gupta403@gmail.com,95243640,Kolkata,WB,Government,2025-06-16,Rejected,176578
+CORE_BANKING,CUST00404,Vikram Gupta,vikram.gupta404@outlook.com,9281793230,Hyderabad,TS,Government,2023-06-30,Rejected,169321
+CRM,CUST00405,Nisha Patel,nisha.patel405@gmail.com,94150937,Kolkata,WB,Retail,2024-10-13,Verified,30386
+CORE_BANKING,CUST00406,Priya Nair,priya.nair406@company.in,+91 95965 55535,Kolkata,WB,Enterprise,2023-01-08,Verified,5808
+CRM,CUST00407,Meera Gupta,meera.gupta407@gmail.com,94357978,Delhi,DL,Enterprise,2025-05-05,Verified,171140
+CORE_BANKING,CUST00408,Sneha Sharma,sneha.sharma408@mail.com,9915671649,Kolkata,WB,Retail,2025-01-23,Pending,135528
+WEB_PORTAL,CUST00409,Ananya Menon,ananya.menon409@mail.com,9178333211,Kolkata,WB,Government,2024-11-20,Verified,62770
+WEB_PORTAL,CUST00410,Pooja Menon,pooja.menon410@gmail.com,9715399156,Delhi,DL,Government,2024-05-02,Pending,63602
+CRM,CUST00411,Vikram Patel,vikram.patel411@gmail.com,9319525690,Chennai,TN,Government,2023-03-31,Verified,207186
+WEB_PORTAL,CUST00412,Sneha Singh,sneha.singh412outlook.com,9752437729,Mumbai,MH,Retail,2024-11-10,Verified,85974
+WEB_PORTAL,CUST00413,Arjun Patel,arjun.patel413@mail.com,9460523302,Chennai,TN,SMB,2025-05-18,Verified,148639
+CORE_BANKING,CUST00414,Kiran Iyer,kiran.iyer414@company.in,9844386125,Pune,MH,Enterprise,2024-11-25,Rejected,176608
+WEB_PORTAL,CUST00415,Rahul Kumar,rahul.kumar415@mail.com,+91 93305 91266,Hyderabad,TS,Government,2024-03-28,Pending,18755
+WEB_PORTAL,CUST00416,Ananya Nair,ananya.nair416@mail.com,9630136749,Delhi,DL,Retail,2023-12-13,Rejected,231727
+WEB_PORTAL,CUST00417,Rohit Gupta,rohit.gupta417@mail.com,+91 91178 30999,Chennai,TN,Government,2024-10-09,Rejected,173977
+CRM,CUST00418,Pooja Gupta,pooja.gupta418@gmail.com,9826068887,Chennai,TN,Retail,2024-08-08,Pending,177643
+WEB_PORTAL,CUST00419,Ananya Singh,,+91 97510 29321,Kolkata,WB,Enterprise,2024-09-05,Verified,147718
+CRM,CUST00420,Rahul Gupta,rahul.gupta420@company.in,9487297585,Delhi,DL,Retail,2023-01-01,Pending,14629
+CRM,CUST00421,Priya Singh,priya.singh421@outlook.com,9542961844,Chennai,TN,Enterprise,2025-05-26,Rejected,187063
+WEB_PORTAL,CUST00422,Rahul Nair,rahul.nair422@company.in,+91 93598 92625,Hyderabad,TS,Retail,2023-03-14,Verified,37668
+CORE_BANKING,CUST00423,Arjun Patel,arjun.patel423@gmail.com,9542340163,Delhi,DL,Enterprise,2024-07-15,Rejected,30045
+CORE_BANKING,CUST00424,Arjun Iyer,arjun.iyer424@company.in,+91 92562 58896,Delhi,DL,SMB,2024-08-08,Pending,42400
+CRM,CUST00425,Kiran Kumar,kiran.kumar425@company.in,9967275784,Delhi,DL,SMB,2023-10-01,Verified,171627
+CORE_BANKING,CUST00426,Ananya Menon,ananya.menon426@gmail.com,,Pune,MH,SMB,2025-02-28,Rejected,135496
+CORE_BANKING,CUST00427,Arjun Nair,arjun.nair427@gmail.com,9068538909,Delhi,DL,SMB,2023-05-08,Pending,24692
+CRM,CUST00428,Sneha Singh,sneha.singh428@mail.com,,Mumbai,MH,Government,2023-12-28,Pending,246973
+CORE_BANKING,CUST00429,Vikram Nair,vikram.nair429mail.com,9754510526,Kolkata,WB,SMB,2023-02-06,Rejected,37464
+WEB_PORTAL,CUST00430,Meera Sharma,meera.sharma430@company.in,9456284177,Hyderabad,TS,SMB,2025-02-26,Verified,54693
+CORE_BANKING,CUST00431,Vikram Sharma,vikram.sharma431@company.in,9374167872,Hyderabad,TS,Government,2024-02-09,Pending,33765
+CORE_BANKING,CUST00432,Ananya Sharma,ananya.sharma432@gmail.com,9569067447,Hyderabad,TS,SMB,2023-06-09,Pending,78698
+WEB_PORTAL,CUST00433,Ananya Menon,ananya.menon433@mail.com,,Delhi,DL,SMB,2023-09-11,Rejected,9629
+CRM,CUST00434,Nisha Reddy,nisha.reddy434@mail.com,9335670860,Bengaluru,KA,Government,2025-06-04,Pending,88844
+CRM,CUST00435,Aarav Singh,aarav.singh435@company.in,9916247554,Bengaluru,KA,SMB,2023-01-01,Verified,99520
+WEB_PORTAL,CUST00436,Pooja Iyer,pooja.iyer436@company.in,9961129109,Delhi,DL,Government,2025-03-08,Verified,24629
+WEB_PORTAL,CUST00437,Arjun Kumar,arjun.kumar437@mail.com,9202368485,Chennai,TN,Retail,2023-11-05,Rejected,114839
+CRM,CUST00438,Arjun Nair,arjun.nair438@company.in,9090367881,Kolkata,WB,Government,2023-01-23,Verified,59244
+CRM,CUST00439,Rahul Sharma,rahul.sharma439@gmail.com,9788443448,Hyderabad,TS,SMB,2024-08-08,Verified,248072
+CRM,CUST00440,Rahul Menon,rahul.menon440@outlook.com,9105955184,Kolkata,WB,Retail,2025-03-20,Verified,220988
+CRM,CUST00441,Sneha Reddy,sneha.reddy441@company.in,9916498373,Delhi,DL,Government,2023-10-14,Pending,121930
+CORE_BANKING,CUST00442,Priya Gupta,priya.gupta442@gmail.com,9239724042,Chennai,TN,SMB,2023-06-01,Verified,116776
+CRM,CUST00443,Priya Das,priya.das443@outlook.com,+91 99166 01002,Delhi,DL,Retail,2024-02-17,Verified,212529
+CORE_BANKING,CUST00444,Ananya Nair,ananya.nair444@gmail.com,9972457230,delhi,DL,Retail,2025-04-17,Verified,147774
+CORE_BANKING,CUST00445,Vikram Patel,,9303662543,Mumbai,MH,Retail,2025-05-06,Rejected,49448
+CORE_BANKING,CUST00446,Ananya Reddy,ananya.reddy446@gmail.com,9109226859,Bengaluru,KA,Enterprise,2023-10-16,Verified,234481
+CORE_BANKING,CUST00447,Ananya Menon,ananya.menon447@company.in,9102252677,Pune,MH,SMB,2024-11-08,Verified,89686
+CORE_BANKING,CUST00448,Rahul Singh,rahul.singh448@company.in,9695236687,Kolkata,WB,Retail,2024-01-30,Rejected,143135
+CRM,CUST00449,Nisha Reddy,,9058721055,Delhi,DL,SMB,2023-03-31,Rejected,68569
+CRM,CUST00450,Priya Reddy,priya.reddy450@gmail.com,+91 96065 01917,Bengaluru,KA,Retail,2025-02-03,Pending,25202
+CORE_BANKING,CUST00451,Aarav Kumar,aarav.kumar451@outlook.com,9284765704,Kolkata,WB,SMB,2025-04-13,Pending,7848
+CORE_BANKING,CUST00452,Kiran Gupta,kiran.gupta452@company.in,9362418623,Delhi,DL,Retail,2025-06-15,Rejected,130151
+CRM,CUST00453,Sneha Gupta,sneha.gupta453@gmail.com,+91 93411 15950,Kolkata,WB,Retail,2024-01-25,Verified,54215
+CRM,CUST00454,Arjun Reddy,arjun.reddy454@company.in,9097005140,Delhi,DL,Enterprise,2023-02-03,Rejected,195234
+CRM,CUST00455,Sneha Singh,sneha.singh455@company.in,9182096790,Delhi,DL,Retail,2024-11-21,Pending,236840
+CRM,CUST00456,Priya Singh,priya.singh456@company.in,9459606339,Kolkata,WB,Retail,2025-01-05,Verified,42387
+CRM,CUST00457,Vikram Nair,vikram.nair457@mail.com,9421495511,Kolkata,WB,Enterprise,2025-03-27,Rejected,175470
+CRM,CUST00458,Rahul Patel,rahul.patel458@company.in,9927589551,Mumbai,MH,Retail,2024-05-14,Verified,199259
+CRM,CUST00459,Priya Nair,priya.nair459@company.in,+91 91367 15778,Bengaluru,KA,Government,2023-06-08,Rejected,57290
+CORE_BANKING,CUST00460,Kiran Iyer,kiran.iyer460@mail.com,,Bengaluru,KA,Government,2023-11-21,Verified,216952
+CRM,CUST00461,Sneha Gupta,sneha.gupta461@outlook.com,9644212146,Pune,MH,SMB,2023-08-07,Verified,53255
+CORE_BANKING,CUST00462,Aarav Patel,aarav.patel462@outlook.com,9778265960,Pune,MH,SMB,2023-12-17,Verified,179080
+CORE_BANKING,CUST00463,Pooja Iyer,pooja.iyer463@outlook.com,96480727,Bengaluru,KA,SMB,2023-06-04,Rejected,187569
+CRM,CUST00464,Arjun Singh,arjun.singh464@company.in,9905504481,Mumbai,MH,Enterprise,2024-01-22,Rejected,142145
+CORE_BANKING,CUST00465,Sneha Patel,sneha.patel465@company.in,9866464911,Hyderabad,TS,Government,2024-04-14,Verified,135129
+WEB_PORTAL,CUST00466,Pooja Kumar,pooja.kumar466@mail.com,9463378613,Mumbai,MH,Government,2023-04-13,Rejected,243025
+CRM,CUST00467,Rohit Gupta,rohit.gupta467@company.in,9463060002,Bengaluru,KA,Enterprise,2024-01-19,Verified,49672
+CORE_BANKING,CUST00468,Nisha Gupta,nisha.gupta468@outlook.com,9096262658,Hyderabad,TS,Retail,2024-07-23,Rejected,225995
+CRM,CUST00469,Rohit Menon,rohit.menon469@company.in,+91 96092 09819,Kolkata,WB,Enterprise,2024-07-20,Pending,67841
+WEB_PORTAL,CUST00470,Rohit Reddy,rohit.reddy470@outlook.com,+91 96404 12091,Chennai,TN,Enterprise,2023-07-18,Pending,29320
+CRM,CUST00471,Ananya Das,ananya.das471@mail.com,+91 96171 36657,Kolkata,WB,Retail,2024-01-06,Verified,94865
+WEB_PORTAL,CUST00472,Sneha Das,sneha.das472@gmail.com,9139080882,mumbai,MH,SMB,2024-09-06,Pending,26874
+CORE_BANKING,CUST00473,Pooja Singh,pooja.singh473@outlook.com,9847768634,Chennai,TN,Government,2023-10-08,Verified,157999
+CRM,CUST00474,Nisha Menon,nisha.menon474@mail.com,9945919663,Hyderabad,TS,SMB,2025-03-24,Verified,139049
+WEB_PORTAL,CUST00475,Vikram Kumar,vikram.kumar475@company.in,+91 95625 31355,Pune,MH,Enterprise,2023-10-28,Pending,126995
+CRM,CUST00476,Nisha Iyer,nisha.iyer476@mail.com,9318491966,Hyderabad,TS,Government,2024-07-29,Verified,76936
+CRM,CUST00477,Kiran Patel,kiran.patel477@company.in,90409074,Bengaluru,KA,Retail,2024-04-08,Verified,174024
+CORE_BANKING,CUST00478,Aarav Patel,aarav.patel478@company.in,9618579064,Pune,MH,Retail,2023-04-08,Verified,166998
+CRM,CUST00479,Ananya Sharma,ananya.sharma479@outlook.com,+91 96321 35800,Hyderabad,TS,Retail,2023-02-18,Verified,91331
+CORE_BANKING,CUST00480,Pooja Kumar,pooja.kumar480@company.in,9971252967,Kolkata,WB,Government,2025-04-11,Verified,89387
+CORE_BANKING,CUST00481,Pooja Das,pooja.das481@company.in,9331170303,Hyderabad,TS,Enterprise,2023-04-05,Verified,190732
+CRM,CUST00482,Meera Singh,meera.singh482@outlook.com,9798363146,Kolkata,WB,SMB,2024-05-31,Rejected,234689
+CORE_BANKING,CUST00483,Ananya Patel,ananya.patel483@outlook.com,9875418156,Hyderabad,TS,Government,2023-01-17,Verified,101935
+WEB_PORTAL,CUST00484,Ananya Sharma,ananya.sharma484@mail.com,9294897861,Delhi,DL,Retail,2024-01-27,Verified,155793
+CRM,CUST00485,Vikram Reddy,vikram.reddy485@company.in,9666134732,Bengaluru,KA,Retail,2024-06-28,Verified,53517
+CORE_BANKING,CUST00486,Arjun Kumar,arjun.kumar486@outlook.com,92257207,Pune,MH,Retail,2025-01-26,Pending,183048
+WEB_PORTAL,CUST00487,Aarav Kumar,aarav.kumar487@gmail.com,+91 91009 43882,Chennai,TN,Enterprise,2024-04-30,Rejected,133624
+WEB_PORTAL,CUST00488,Pooja Iyer,pooja.iyer488@mail.com,,Mumbai,MH,SMB,2023-09-21,Pending,98636
+WEB_PORTAL,CUST00489,Meera Sharma,meera.sharma489@mail.com,9361487824,Hyderabad,TS,Enterprise,2024-08-14,Verified,54957
+CORE_BANKING,CUST00490,Aarav Kumar,aarav.kumar490@gmail.com,9541072728,Mumbai,MH,Enterprise,2024-12-19,Verified,214658
+CRM,CUST00491,Vikram Sharma,vikram.sharma491@company.in,9740650042,Pune,MH,SMB,2023-02-11,Verified,191960
+CORE_BANKING,CUST00492,Vikram Singh,vikram.singh492gmail.com,9536661449,Delhi,DL,SMB,2023-07-21,Pending,70541
+CORE_BANKING,CUST00493,Rahul Gupta,rahul.gupta493@company.in,9782661287,Mumbai,MH,Enterprise,2023-07-24,Rejected,127303
+WEB_PORTAL,CUST00494,Kiran Gupta,kiran.gupta494@gmail.com,9294398529,Pune,MH,Government,2023-01-29,Pending,110628
+WEB_PORTAL,CUST00495,Rohit Sharma,rohit.sharma495@mail.com,9415914975,Pune,MH,Retail,2025-04-06,Pending,140335
+CRM,CUST00496,Rahul Nair,rahul.nair496@outlook.com,92440793,Delhi,DL,Retail,2024-05-22,Verified,69803
+WEB_PORTAL,CUST00497,Priya Patel,priya.patel497@mail.com,9467238497,Pune,MH,SMB,2023-01-26,Pending,219577
+WEB_PORTAL,CUST00498,Pooja Reddy,pooja.reddy498@outlook.com,+91 91975 46617,Hyderabad,TS,Government,2024-06-07,Verified,157184
+WEB_PORTAL,CUST00499,Vikram Sharma,vikram.sharma499@mail.com,9277402588,Delhi,DL,SMB,2024-10-28,Pending,97239
+WEB_PORTAL,CUST00500,Rohit Kumar,rohit.kumar500@outlook.com,9461767929,Chennai,TN,Enterprise,2024-04-15,Verified,158221
+CORE_BANKING,DUP00317,Aarav Das,aarav.das317@mail.com,9171357852,Mumbai,MH,Retail,2023-01-23,Pending,80328
+CORE_BANKING,DUP00425,KIRAN KUMAR,kiran.kumar425@company.in,9967275784,Delhi,DL,SMB,2023-10-01,Pending,171627
+WEB_PORTAL,DUP00207,Vikram Iyer,vikram.iyer207@company.in,9947697357,bengaluru,KA,Enterprise,2025-04-02,Pending,105315
+CORE_BANKING,DUP00035,Nisha Sharma,nisha.sharma35@outlook.com,9123281206,mumbai,MH,Enterprise,2025-01-27,Rejected,23659
+CORE_BANKING,DUP00024,Meera Patel,meera.patel24@company.in,9122362316,Delhi,DL,Government,2023-10-20,Pending,242197
+WEB_PORTAL,DUP00016,AARAV IYER,aarav.iyer16@company.in,+91 96801 12805,Kolkata,WB,Retail,2023-05-14,Pending,60070
+CRM,DUP00437,Arjun Kumar,arjun.kumar437@mail.com,9202368485,Chennai,TN,Retail,2023-11-05,Rejected,114839
+CORE_BANKING,DUP00376,Rohit Kumar,rohit.kumar376@gmail.com,+91 93425 83230,Kolkata,WB,SMB,2024-01-04,Pending,176670
+WEB_PORTAL,DUP00082,Meera Patel,meera.patel82@mail.com,9592555625,Delhi,DL,Government,2023-03-03,Pending,41930
+CORE_BANKING,DUP00119,ANANYA MENON,,9512382825,bengaluru,KA,SMB,2025-04-09,Pending,172897
+WEB_PORTAL,DUP00050,ARJUN SINGH,arjun.singh50@mail.com,9617964053,Pune,MH,Enterprise,2024-04-09,Verified,20872
+CRM,DUP00341,Rahul Das,rahul.das341@mail.com,,Pune,MH,Retail,2024-12-09,Pending,131121
+CRM,DUP00055,Ananya Iyer,ananya.iyer55@company.in,9711116152,pune,MH,Retail,2023-11-17,Rejected,97693
+CRM,DUP00256,AARAV MENON,aarav.menon256@outlook.com,+91 94384 21503,pune,MH,SMB,2023-03-30,Pending,94159
+CORE_BANKING,DUP00479,ANANYA SHARMA,ananya.sharma479@outlook.com,+91 96321 35800,Hyderabad,TS,Retail,2023-02-18,Pending,91331
+CORE_BANKING,DUP00348,MEERA NAIR,meera.nair348@outlook.com,9213760375,pune,MH,Government,2025-01-20,Verified,170004
+CRM,DUP00244,Rohit Reddy,rohit.reddy244@outlook.com,9975736609,kolkata,WB,Retail,2023-07-29,Verified,123386
+WEB_PORTAL,DUP00166,Aarav Singh,aarav.singh166@mail.com,,Hyderabad,TS,SMB,2023-07-25,Pending,133339
+CRM,DUP00390,Pooja Gupta,,9125777118,Kolkata,WB,Enterprise,2023-07-19,Pending,49718
+CORE_BANKING,DUP00396,Pooja Gupta,pooja.gupta396@gmail.com,9432630397,kolkata,WB,Retail,2023-09-07,Rejected,174881
+CRM,DUP00414,KIRAN IYER,kiran.iyer414@company.in,9844386125,Pune,MH,Enterprise,2024-11-25,Pending,176608
+WEB_PORTAL,DUP00470,Rohit Reddy,rohit.reddy470@outlook.com,+91 96404 12091,chennai,TN,Enterprise,2023-07-18,Pending,29320
+CRM,DUP00408,SNEHA SHARMA,sneha.sharma408@mail.com,9915671649,kolkata,WB,Retail,2025-01-23,Pending,135528
+WEB_PORTAL,DUP00122,Kiran Gupta,kiran.gupta122@outlook.com,9225790507,Hyderabad,TS,Government,2024-05-13,Pending,184489
+CRM,DUP00054,Vikram Kumar,vikram.kumar54@company.in,9478961183,Delhi,DL,Government,2024-08-22,Rejected,196263
+CRM,DUP00461,Sneha Gupta,sneha.gupta461@outlook.com,9644212146,Pune,MH,SMB,2023-08-07,Pending,53255
+WEB_PORTAL,DUP00451,AARAV KUMAR,aarav.kumar451@outlook.com,9284765704,kolkata,WB,SMB,2025-04-13,Pending,7848
+WEB_PORTAL,DUP00090,SNEHA NAIR,sneha.nair90@company.in,9665240415,Kolkata,WB,Enterprise,2025-01-08,Verified,40985
+CRM,DUP00373,RAHUL SHARMA,rahul.sharma373@mail.com,+91 95498 22749,bengaluru,KA,SMB,2023-05-11,Verified,67229
+CRM,DUP00457,Vikram Nair,vikram.nair457@mail.com,9421495511,Kolkata,WB,Enterprise,2025-03-27,Rejected,175470
+WEB_PORTAL,DUP00197,SNEHA DAS,sneha.das197@gmail.com,+91 92318 43222,Kolkata,WB,Enterprise,2024-05-08,Verified,131226
+CORE_BANKING,DUP00387,Pooja Das,pooja.das387@outlook.com,99385977,Chennai,TN,Government,2023-07-26,Verified,188583
+CRM,DUP00499,VIKRAM SHARMA,vikram.sharma499@mail.com,9277402588,delhi,DL,SMB,2024-10-28,Pending,97239
+CORE_BANKING,DUP00216,RAHUL SINGH,rahul.singh216@outlook.com,9132611178,kolkata,WB,Retail,2023-01-24,Verified,167031
+CRM,DUP00473,POOJA SINGH,pooja.singh473@outlook.com,9847768634,Chennai,TN,Government,2023-10-08,Pending,157999
+WEB_PORTAL,DUP00033,Aarav Nair,aarav.nair33@gmail.com,9271094777,Hyderabad,TS,Retail,2023-10-08,Verified,110043
+CRM,DUP00032,Pooja Das,pooja.das32@outlook.com,9182337498,chennai,TN,Enterprise,2023-11-10,Pending,84237
+CRM,DUP00314,SNEHA GUPTA,sneha.gupta314@gmail.com,9427624671,pune,MH,Government,2024-04-15,Pending,152391
+CRM,DUP00129,ROHIT SINGH,rohit.singh129@company.in,+91 96110 37129,Bengaluru,KA,Retail,2024-02-10,Rejected,186936
+CORE_BANKING,DUP00059,KIRAN KUMAR,kiran.kumar59@company.in,9445107622,bengaluru,KA,Enterprise,2023-01-08,Verified,109089
+WEB_PORTAL,DUP00020,ANANYA IYER,ananya.iyer20@gmail.com,9465648236,mumbai,MH,Enterprise,2023-11-18,Rejected,148638
+CORE_BANKING,DUP00434,Nisha Reddy,nisha.reddy434@mail.com,9335670860,Bengaluru,KA,Government,2025-06-04,Pending,88844
+CRM,DUP00384,PRIYA GUPTA,priya.gupta384company.in,9022599996,pune,MH,SMB,2024-12-03,Rejected,33478
+WEB_PORTAL,DUP00038,NISHA GUPTA,nisha.gupta38@gmail.com,95125674,Delhi,DL,Enterprise,2025-04-13,Verified,35388
+CORE_BANKING,DUP00227,ROHIT DAS,rohit.das227@company.in,+91 91181 02203,Kolkata,WB,Government,2024-07-18,Pending,142840

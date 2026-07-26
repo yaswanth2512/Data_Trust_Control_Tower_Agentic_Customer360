@@ -1,0 +1,2 @@
+gate,run_id,overall_quality_score,source_drift_flags,critical_actions,anomaly_records,decision,decision_explanation,approved_by
+Executive BI release gate,RUN-20260726-2347,83.92,0,14,133,HOLD_FOR_REVIEW,Human review required for high-impact exceptions before publishing,Pending human steward

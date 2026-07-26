@@ -1,0 +1,4 @@
+source_system,records_received,required_fields,schema_status,missing_columns,completeness_score,freshness_sla,control_owner
+CORE_BANKING,185,8,Pass,None,99.1%,Daily,Data Platform
+CRM,172,7,Pass,None,98.8%,Daily,Data Platform
+WEB_PORTAL,188,6,Pass,None,99.0%,Daily,Data Platform

@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "Splink",
+    "engine": "4.0.16",
+    "status": "Executed",
+    "business_role": "Probabilistic entity resolution for MDM",
+    "sample_result": 29,
+    "evidence_file": "splink_match_evidence.csv"
+  },
+  {
+    "tool": "Apache DataFusion",
+    "engine": "datafusion-python",
+    "status": "Executed",
+    "business_role": "Fast local SQL over source files",
+    "sample_result": 545
+  },
+  {
+    "tool": "Evidence",
+    "engine": "SQL + Markdown project scaffold",
+    "status": "Generated",
+    "business_role": "Git-friendly executive reporting"
+  }
+]

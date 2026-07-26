@@ -1,0 +1,7 @@
+field,classification,contains_pii,allowed_roles,handling_rule
+golden_customer_id,Internal,No,Analyst; Data Steward; BI Lead,Use as reporting key
+full_name,Confidential,Yes,Data Steward; Operations Analyst,Mask in demos outside approved workspace
+email,Confidential,Yes,Data Steward; Operations Analyst,Do not export to public dashboards
+phone,Confidential,Yes,Data Steward,Restrict to remediation workflow
+total_revenue,Internal,No,Analyst; BI Lead; Operations Lead,Aggregate for executive reporting
+risk_score,Internal,No,Analyst; Data Steward; BI Lead,Show with explanation and disclaimer

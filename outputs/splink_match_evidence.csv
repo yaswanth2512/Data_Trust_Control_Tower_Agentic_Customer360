@@ -1,0 +1,30 @@
+match_weight,match_probability,unique_id_l,unique_id_r,full_name_l,full_name_r,gamma_full_name,email_l,email_r,gamma_email,phone_l,phone_r,gamma_phone,city_l,city_r,gamma_city,match_key
+21.108499642516477,0.9999995577088474,CUST00033,DUP00033,Aarav Nair,Aarav Nair,4,aarav.nair33@gmail.com,aarav.nair33@gmail.com,4,9271094777,9271094777,1,Hyderabad,Hyderabad,1,0
+9.677350305017121,0.9987801759450111,CUST00473,DUP00473,Pooja Singh,POOJA SINGH,0,pooja.singh473@outlook.com,pooja.singh473@outlook.com,4,9847768634,9847768634,1,Chennai,Chennai,1,0
+13.143581234667952,0.9998895057169732,CUST00390,DUP00390,Pooja Gupta,Pooja Gupta,4,,,-1,9125777118,9125777118,1,Kolkata,Kolkata,1,0
+21.108499642516477,0.9999995577088474,CUST00122,DUP00122,Kiran Gupta,Kiran Gupta,4,kiran.gupta122@outlook.com,kiran.gupta122@outlook.com,4,9225790507,9225790507,1,Hyderabad,Hyderabad,1,0
+20.693462143237632,0.9999994102785501,CUST00387,DUP00387,Pooja Das,Pooja Das,4,pooja.das387@outlook.com,pooja.das387@outlook.com,4,99385977,99385977,1,Chennai,Chennai,1,0
+10.52353714179532,0.9993211017050874,CUST00166,DUP00166,Aarav Singh,Aarav Singh,4,aarav.singh166@mail.com,aarav.singh166@mail.com,4,,,-1,Hyderabad,Hyderabad,1,0
+21.108499642516477,0.9999995577088474,CUST00317,DUP00317,Aarav Das,Aarav Das,4,aarav.das317@mail.com,aarav.das317@mail.com,4,9171357852,9171357852,1,Mumbai,Mumbai,1,0
+20.88610722118003,0.9999994839936933,CUST00437,DUP00437,Arjun Kumar,Arjun Kumar,4,arjun.kumar437@mail.com,arjun.kumar437@mail.com,4,9202368485,9202368485,1,Chennai,Chennai,1,0
+21.37153404835027,0.9999996314240123,CUST00461,DUP00461,Sneha Gupta,Sneha Gupta,4,sneha.gupta461@outlook.com,sneha.gupta461@outlook.com,4,9644212146,9644212146,1,Pune,Pune,1,0
+9.677350305017121,0.9987801759450111,CUST00038,DUP00038,Nisha Gupta,NISHA GUPTA,0,nisha.gupta38@gmail.com,nisha.gupta38@gmail.com,4,95125674,95125674,1,Delhi,Delhi,1,0
+9.677350305017121,0.9987801759450111,CUST00414,DUP00414,Kiran Iyer,KIRAN IYER,0,kiran.iyer414@company.in,kiran.iyer414@company.in,4,9844386125,9844386125,1,Pune,Pune,1,0
+9.677350305017121,0.9987801759450111,CUST00479,DUP00479,Ananya Sharma,ANANYA SHARMA,0,ananya.sharma479@outlook.com,ananya.sharma479@outlook.com,4,+91 96321 35800,+91 96321 35800,1,Hyderabad,Hyderabad,1,0
+20.693462143237632,0.9999994102785501,CUST00054,DUP00054,Vikram Kumar,Vikram Kumar,4,vikram.kumar54@company.in,vikram.kumar54@company.in,4,9478961183,9478961183,1,Delhi,Delhi,1,0
+11.108499642516477,0.9995472986906759,CUST00341,DUP00341,Rahul Das,Rahul Das,4,rahul.das341@mail.com,rahul.das341@mail.com,4,,,-1,Pune,Pune,1,0
+21.693462143237632,0.9999997051391881,CUST00434,DUP00434,Nisha Reddy,Nisha Reddy,4,nisha.reddy434@mail.com,nisha.reddy434@mail.com,4,9335670860,9335670860,1,Bengaluru,Bengaluru,1,0
+9.677350305017121,0.9987801759450111,CUST00050,DUP00050,Arjun Singh,ARJUN SINGH,0,arjun.singh50@mail.com,arjun.singh50@mail.com,4,9617964053,9617964053,1,Pune,Pune,1,0
+20.52353714179532,0.9999993365634178,CUST00082,DUP00082,Meera Patel,Meera Patel,4,meera.patel82@mail.com,meera.patel82@mail.com,4,9592555625,9592555625,1,Delhi,Delhi,1,0
+9.677350305017121,0.9987801759450111,CUST00129,DUP00129,Rohit Singh,ROHIT SINGH,0,rohit.singh129@company.in,rohit.singh129@company.in,4,+91 96110 37129,+91 96110 37129,1,Bengaluru,Bengaluru,1,0
+20.52353714179532,0.9999993365634178,CUST00024,DUP00024,Meera Patel,Meera Patel,4,meera.patel24@company.in,meera.patel24@company.in,4,9122362316,9122362316,1,Delhi,Delhi,1,0
+9.677350305017121,0.9987801759450111,CUST00227,DUP00227,Rohit Das,ROHIT DAS,0,rohit.das227@company.in,rohit.das227@company.in,4,+91 91181 02203,+91 91181 02203,1,Kolkata,Kolkata,1,0
+9.677350305017121,0.9987801759450111,CUST00197,DUP00197,Sneha Das,SNEHA DAS,0,sneha.das197@gmail.com,sneha.das197@gmail.com,4,+91 92318 43222,+91 92318 43222,1,Kolkata,Kolkata,1,0
+9.677350305017121,0.9987801759450111,CUST00425,DUP00425,Kiran Kumar,KIRAN KUMAR,0,kiran.kumar425@company.in,kiran.kumar425@company.in,4,9967275784,9967275784,1,Delhi,Delhi,1,0
+20.88610722118003,0.9999994839936933,CUST00457,DUP00457,Vikram Nair,Vikram Nair,4,vikram.nair457@mail.com,vikram.nair457@mail.com,4,9421495511,9421495511,1,Kolkata,Kolkata,1,0
+9.677350305017121,0.9987801759450111,CUST00090,DUP00090,Sneha Nair,SNEHA NAIR,0,sneha.nair90@company.in,sneha.nair90@company.in,4,9665240415,9665240415,1,Kolkata,Kolkata,1,0
+3.2545221466648364,0.905155054124299,CUST00412,CUST00428,Sneha Singh,Sneha Singh,4,sneha.singh412outlook.com,sneha.singh428@mail.com,2,9752437729,,-1,Mumbai,Mumbai,1,0
+21.693462143237632,0.9999997051391881,CUST00376,DUP00376,Rohit Kumar,Rohit Kumar,4,rohit.kumar376@gmail.com,rohit.kumar376@gmail.com,4,+91 93425 83230,+91 93425 83230,1,Kolkata,Kolkata,1,0
+9.677350305017121,0.9987801759450111,CUST00016,DUP00016,Aarav Iyer,AARAV IYER,0,aarav.iyer16@company.in,aarav.iyer16@company.in,4,+91 96801 12805,+91 96801 12805,1,Kolkata,Kolkata,1,0
+3.2545221466648364,0.905155054124299,CUST00426,CUST00447,Ananya Menon,Ananya Menon,4,ananya.menon426@gmail.com,ananya.menon447@company.in,2,,9102252677,-1,Pune,Pune,1,0
+3.4769145680012845,0.9175877050126031,CUST00313,CUST00372,Nisha Kumar,Nisha Kumar,4,nisha.kumar313@mail.com,nisha.kumar372@gmail.com,2,,9311091939,-1,Bengaluru,Bengaluru,1,0

@@ -1,0 +1,77 @@
+priority,golden_customer_id,customer_name,segment,city,risk_score,issue_summary,recommended_action,owner
+Critical,GC00390,Pooja Gupta,Enterprise,Kolkata,100,Low data quality score; KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00119,Ananya Menon,Smb,Bengaluru,90,Low data quality score; KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00166,Aarav Singh,Smb,Hyderabad,90,Low data quality score; KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00009,Priya Patel,Government,Chennai,85,Low data quality score; KYC not verified; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00185,Nisha Menon,Retail,Bengaluru,85,Low data quality score; KYC not verified; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00313,Nisha Kumar,Retail,Bengaluru,85,Low data quality score; KYC not verified; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00001,Rohit Patel,Government,Bengaluru,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00043,Rahul Gupta,Enterprise,Kolkata,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00049,Rohit Iyer,Retail,Bengaluru,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00142,Sneha Singh,Retail,Bengaluru,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00225,Arjun Iyer,Enterprise,Kolkata,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00253,Nisha Gupta,Enterprise,Pune,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00274,Pooja Singh,Retail,Chennai,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00341,Rahul Das,Retail,Pune,75,Low data quality score; KYC not verified; Duplicate profile merged,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00384,Priya Gupta,Smb,Pune,75,Low data quality score; KYC not verified; Duplicate profile merged,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00403,Vikram Gupta,Government,Kolkata,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00426,Ananya Menon,Smb,Pune,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00433,Ananya Menon,Smb,Delhi,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00488,Pooja Iyer,Smb,Mumbai,75,Low data quality score; KYC not verified; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00143,Priya Gupta,Smb,Chennai,70,Low data quality score; KYC not verified; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00184,Rohit Iyer,Enterprise,Kolkata,70,Low data quality score; KYC not verified; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00243,Pooja Das,Government,Hyderabad,70,Low data quality score; KYC not verified; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00252,Nisha Iyer,Retail,Chennai,70,Low data quality score; KYC not verified; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00449,Nisha Reddy,Smb,Delhi,70,Low data quality score; KYC not verified; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00035,Nisha Sharma,Enterprise,Mumbai,65,KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00054,Vikram Kumar,Government,Delhi,65,KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00082,Meera Patel,Government,Delhi,65,KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00451,Aarav Kumar,Smb,Kolkata,65,KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+Critical,GC00470,Rohit Reddy,Enterprise,Chennai,65,KYC not verified; Duplicate profile merged; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00003,Vikram Kumar,Retail,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00018,Meera Iyer,Enterprise,Chennai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00029,Arjun Gupta,Government,Delhi,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00078,Ananya Nair,Enterprise,Mumbai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00081,Rohit Kumar,Smb,Delhi,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00091,Ananya Kumar,Smb,Delhi,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00100,Aarav Das,Enterprise,Mumbai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00114,Nisha Reddy,Enterprise,Pune,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00118,Kiran Das,Government,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00139,Kiran Sharma,Smb,Hyderabad,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00153,Sneha Sharma,Enterprise,Pune,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00169,Priya Singh,Government,Hyderabad,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00171,Ananya Das,Retail,Hyderabad,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00211,Pooja Nair,Enterprise,Pune,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00238,Rohit Nair,Government,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00245,Meera Sharma,Smb,Hyderabad,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00270,Aarav Menon,Smb,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00272,Vikram Patel,Government,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00277,Vikram Patel,Government,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00279,Meera Menon,Smb,Delhi,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00290,Priya Patel,Smb,Mumbai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00316,Kiran Iyer,Government,Chennai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00326,Vikram Nair,Smb,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00329,Priya Reddy,Smb,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00352,Rohit Singh,Retail,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00363,Aarav Das,Retail,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00382,Nisha Singh,Smb,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00389,Meera Gupta,Government,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00428,Sneha Singh,Government,Mumbai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00429,Vikram Nair,Smb,Kolkata,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00445,Vikram Patel,Retail,Mumbai,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00463,Pooja Iyer,Smb,Bengaluru,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00486,Arjun Kumar,Retail,Pune,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00492,Vikram Singh,Smb,Delhi,60,Low data quality score; KYC not verified,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00032,Pooja Das,Enterprise,Chennai,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00227,Rohit Das,Government,Kolkata,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00256,Aarav Menon,Smb,Pune,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00314,Sneha Gupta,Government,Pune,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00317,Aarav Das,Retail,Mumbai,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00396,Pooja Gupta,Retail,Kolkata,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00414,Kiran Iyer,Enterprise,Pune,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00434,Nisha Reddy,Government,Bengaluru,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00437,Arjun Kumar,Retail,Chennai,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00457,Vikram Nair,Enterprise,Kolkata,55,KYC not verified; Duplicate profile merged; High-value customer,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00024,Meera Patel,Government,Delhi,50,KYC not verified; Duplicate profile merged; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00367,Rohit Gupta,Enterprise,Bengaluru,50,KYC not verified; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst
+High,GC00378,Nisha Kumar,Enterprise,Hyderabad,50,KYC not verified; High-value customer; Open SLA risk,Steward review before next BI refresh,Business Data Services Analyst

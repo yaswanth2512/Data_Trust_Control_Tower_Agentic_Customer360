@@ -1,0 +1,8 @@
+city,golden_customers,avg_quality_score,critical_high_exceptions,exception_rate
+Bengaluru,73,77.53,14,19.18
+Chennai,62,81.53,9,14.52
+Delhi,85,82.59,10,11.76
+Hyderabad,62,85.73,7,11.29
+Kolkata,83,81.08,17,20.48
+Mumbai,55,82.09,8,14.55
+Pune,80,83.75,11,13.75

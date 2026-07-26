@@ -1,0 +1,6 @@
+metric,definition,target,owner,cadence
+North Star,Trusted BI refreshes,>= 95% conditional releases without blocking control,Product Owner,Weekly
+Data quality,Overall quality score,>= 90%,Data Steward,Every refresh
+Operations,Critical action review SLA,< 1 business day,Operations Lead,Daily
+Efficiency,Manual review avoided,>= 30% of low-risk queue,Analytics Lead,Monthly
+Governance,Sensitive fields classified,100% before sharing,Data Governance,Release
