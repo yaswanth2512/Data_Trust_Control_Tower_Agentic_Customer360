@@ -1,0 +1,10 @@
+services:
+  data-trust-control-tower-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.panel
+    image: data-trust-control-tower-panel:local
+    ports:
+      - "5006:5006"
+    volumes:
+      - ./outputs:/app/outputs

@@ -1,0 +1,9 @@
+services:
+  data-trust-control-tower:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: data-trust-control-tower:local
+    volumes:
+      - ./outputs:/app/outputs
+    command: ["src/run_pipeline.py"]
