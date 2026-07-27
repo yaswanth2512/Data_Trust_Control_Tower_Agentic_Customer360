@@ -13,9 +13,9 @@ The project builds a governed customer master, validates data quality, monitors 
 **Decision:** Hold or conditionally release the executive BI refresh, then focus the team on the highest-impact fixes  
 **Why it is unique:** It connects MDM, data quality, anomaly detection, process intelligence, and agentic recommendations in one auditable workflow.
 
-## Why This Project Is Strong for Genpact Analyst - Business Data Services
+## Why This Project Is Strong for - Business Data Services
 
-| JD Requirement | Project Evidence |
+| Requirement | Project Evidence |
 |---|---|
 | Supports data analysis and reporting tasks | Customer 360, segment summary, monthly trend, scorecard outputs |
 | Learns analytics tools and delivery processes | Python pipeline, SQL checks, Excel workbook, Power BI design |
@@ -91,11 +91,11 @@ python src/data_quality_pipeline.py
 python src/agentic_control_tower.py
 ```
 
-## Recommended Resume Project Title
+
 
 **Data Trust Control Tower: Agentic Customer 360**
 
-## Short Resume Description
+## Short  Description
 
 Built a product-grade data trust control tower that resolves multi-source customer duplicates into a golden master, monitors schema/completeness drift, detects explainable revenue/SLA anomalies, prioritizes a revenue-at-risk proxy, and routes human-approved actions through Excel/Power BI release-gate dashboards.
 
